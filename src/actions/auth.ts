@@ -3,6 +3,7 @@
 import { auth } from "@/lib/auth";
 import { daftarSchema, masukSchema } from "@/lib/validations";
 import { headers } from "next/headers";
+import { redirect } from "next/navigation";
 import type { ActionResult } from "@/types/action-result";
 
 export async function masukAction(
@@ -72,4 +73,9 @@ export async function keluarAction(): Promise<ActionResult<null>> {
   } catch {
     return { success: false, error: "Gagal keluar. Coba lagi." };
   }
+}
+
+export async function keluarDanRedirect(): Promise<void> {
+  await auth.api.signOut({ headers: await headers() });
+  redirect("/masuk");
 }

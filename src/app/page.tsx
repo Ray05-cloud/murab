@@ -14,7 +14,7 @@ export default async function HomePage() {
   return (
     <main className="flex min-h-screen items-center justify-center bg-[#f8fafc] px-4">
       <div className="w-full max-w-md text-center">
-        <div className="mb-5 inline-flex size-16 items-center justify-center rounded-3xl bg-[#00a86b] font-arabic text-3xl font-bold text-white shadow-sm">
+        <div className="mb-5 inline-flex size-16 items-center justify-center rounded-3xl bg-[#047857] font-arabic text-3xl font-bold text-white shadow-sm">
           م
         </div>
         <h1 className="text-3xl font-extrabold tracking-tight text-slate-900">Mu&apos;rab</h1>
@@ -25,7 +25,7 @@ export default async function HomePage() {
         <div className="mt-8 space-y-3 rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
           <Link
             href="/masuk"
-            className="block w-full rounded-xl bg-[#00a86b] px-4 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#00945e]"
+            className="block w-full rounded-xl bg-[#047857] px-4 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#036b4a]"
           >
             Masuk
           </Link>

@@ -104,7 +104,7 @@ export function DaftarForm() {
       <button
         type="submit"
         disabled={pending}
-        className="w-full rounded-xl bg-[#00a86b] px-4 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#00945e] disabled:cursor-not-allowed disabled:opacity-60"
+        className="w-full rounded-xl bg-[#047857] px-4 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#036b4a] disabled:cursor-not-allowed disabled:opacity-60"
       >
         {pending ? "Memproses..." : "Daftar"}
       </button>

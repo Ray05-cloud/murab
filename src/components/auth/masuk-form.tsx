@@ -1,18 +1,15 @@
 "use client";
 
-import { useActionState } from "react";
-import { useRouter, useSearchParams } from "next/navigation";
-import { useEffect } from "react";
+import { useActionState, useEffect } from "react";
+import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { masukAction } from "@/actions/auth";
 import type { ActionResult } from "@/types/action-result";
 
 const initialState: ActionResult<null> | null = null;
 
-export function MasukForm() {
+export function MasukForm({ redirectTo = "/dashboard" }: { redirectTo?: string }) {
   const router = useRouter();
-  const searchParams = useSearchParams();
-  const redirectTo = searchParams.get("redirect") ?? "/dashboard";
   const [state, formAction, pending] = useActionState(masukAction, initialState);
 
   useEffect(() => {
@@ -69,7 +66,7 @@ export function MasukForm() {
       <button
         type="submit"
         disabled={pending}
-        className="w-full rounded-xl bg-[#00a86b] px-4 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#00945e] disabled:cursor-not-allowed disabled:opacity-60"
+        className="w-full rounded-xl bg-[#047857] px-4 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#036b4a] disabled:cursor-not-allowed disabled:opacity-60"
       >
         {pending ? "Memproses..." : "Masuk"}
       </button>

@@ -15,7 +15,7 @@ const amiri = Amiri({
 });
 
 export const metadata: Metadata = {
-  title: "Mu'rab — Platform Belajar Nahwu & I'rab",
+  title: "Mu'rab · Platform Belajar Nahwu & I'rab",
   description: "Bank latihan bertingkat, pembahasan kaidah per kata, bookmark referensi, dan progres belajar nahwu.",
 };
 
