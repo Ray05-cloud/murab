@@ -18,6 +18,14 @@ npm run dev
 
 Buka http://localhost:3000.
 
+## Deploy
+
+- Production: https://murab.vercel.app
+- Repo: https://github.com/Ray05-cloud/murab (`master` = production branch)
+- Auto-deploy aktif: setiap `git push` ke `master` membangun ulang production.
+- Manual: `vercel --prod`.
+
+
 ## Verifikasi
 
 ```bash
