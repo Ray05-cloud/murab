@@ -1,0 +1,466 @@
+{
+  "book": "tajil-an-nada",
+  "chapters": [
+    {
+      "chapterTitle": "منصوبات الأسماء",
+      "content": [
+        "المنصوبات خمسة عشر: المفعول به، والمصدر (المفعول المطلق)، وظرف الزمان، وظرف المكان، والحال، والتمييز، والمستثنى، واسم لا، والمنادى، والمفعول من أجله، والمفعول معه، وخبر كان وأخواتها، واسم إن وأخواتها، والتابع للمنصوب.",
+        "والمنصوب ما دخل عليه عامل النصب، وعلامة نصبه الأصلية الفتحة.",
+        "نحو: رأيتُ زيدًا، وإنَّ زيدًا قائمٌ، وكانَ زيدٌ قائمًا.",
+        "وينوب عن الفتحة الألف في الأسماء الستة، والكسرة في جمع المؤنث السالم، والياء في المثنى وجمع المذكر السالم، وحذف النون في الأفعال الخمسة."
+      ],
+      "questions": [
+        {
+          "promptAr": "كم عدد المنصوبات من الأسماء؟",
+          "promptId": "Ada berapa jenis isim mansubat?",
+          "hint": "Dalam matan Jurumiyyah disebut lima belas.",
+          "explanationAr": "المنصوبات خمسة عشر، كما عدّها المصنف في باب المنصوبات.",
+          "explanationId": "Isim mansubat ada lima belas, sebagaimana disebutkan dalam bab mansubat.",
+          "choices": [
+            { "label": "A", "textAr": "خمسة عشر", "descriptionId": "Lima belas", "isCorrect": true },
+            { "label": "B", "textAr": "عشرة", "descriptionId": "Kurang", "isCorrect": false },
+            { "label": "C", "textAr": "سبعة", "descriptionId": "Kurang", "isCorrect": false },
+            { "label": "D", "textAr": "عشرون", "descriptionId": "Terlalu banyak", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما العلامة الأصلية للنصب؟",
+          "promptId": "Apa tanda asal nasab?",
+          "hint": "Fathah.",
+          "explanationAr": "العلامة الأصلية للنصب هي الفتحة، نحو: رأيتُ زيدًا.",
+          "explanationId": "Tanda asal nasab adalah fathah, seperti رأيتُ زيدًا.",
+          "choices": [
+            { "label": "A", "textAr": "الفتحة", "descriptionId": "Tanda asal nasab", "isCorrect": true },
+            { "label": "B", "textAr": "الضمة", "descriptionId": "Tanda rafa'", "isCorrect": false },
+            { "label": "C", "textAr": "الكسرة", "descriptionId": "Tanda khafd; kadang naib nasab", "isCorrect": false },
+            { "label": "D", "textAr": "السكون", "descriptionId": "Tanda jazm", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي ليس من المنصوبات؟",
+          "promptId": "Manakah yang bukan mansubat?",
+          "hint": "Fa'il marfu'.",
+          "explanationAr": "الفاعل من المرفوعات، وليس من المنصوبات.",
+          "explanationId": "Fa'il termasuk marfu'at, bukan mansubat.",
+          "choices": [
+            { "label": "A", "textAr": "الفاعل", "descriptionId": "Marfu', bukan mansub", "isCorrect": true },
+            { "label": "B", "textAr": "المفعول به", "descriptionId": "Mansub", "isCorrect": false },
+            { "label": "C", "textAr": "الحال", "descriptionId": "Mansub", "isCorrect": false },
+            { "label": "D", "textAr": "التمييز", "descriptionId": "Mansub", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "بماذا ينصب جمع المؤنث السالم؟",
+          "promptId": "Dengan apa jamak muannats salim dinasabkan?",
+          "hint": "Naib anil fathah.",
+          "explanationAr": "ينصب جمع المؤنث السالم بالكسرة نيابة عن الفتحة، نحو: رأيتُ المسلماتِ.",
+          "explanationId": "Jamak muannats salim dinasabkan dengan kasrah sebagai pengganti fathah, seperti رأيتُ المسلماتِ.",
+          "choices": [
+            { "label": "A", "textAr": "بالكسرة نيابة عن الفتحة", "descriptionId": "Kasrah pengganti fathah", "isCorrect": true },
+            { "label": "B", "textAr": "بالفتحة الظاهرة", "descriptionId": "Bukan tanda asalnya di sini", "isCorrect": false },
+            { "label": "C", "textAr": "بالياء", "descriptionId": "Itu untuk mutsanna/jamak mudzakkar salim", "isCorrect": false },
+            { "label": "D", "textAr": "بالألف", "descriptionId": "Itu untuk asma' sittah", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "«خبر كان» من أي قسم من أقسام الإعراب؟",
+          "promptId": "«Khabar كان» termasuk bagian i'rab apa?",
+          "hint": "كان menasabkan khabar.",
+          "explanationAr": "خبر كان وأخواتها من المنصوبات.",
+          "explanationId": "Khabar كان dan saudaranya termasuk mansubat.",
+          "choices": [
+            { "label": "A", "textAr": "المنصوبات", "descriptionId": "Mansub", "isCorrect": true },
+            { "label": "B", "textAr": "المرفوعات", "descriptionId": "Itu isim كان", "isCorrect": false },
+            { "label": "C", "textAr": "المخفوضات", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "المجزومات", "descriptionId": "Jazm untuk fi'l", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "المفعول به",
+      "content": [
+        "المفعول به هو الاسم المنصوب الذي يقع عليه فعل الفاعل.",
+        "نحو: ضربتُ زيدًا، وركبتُ الفرسَ.",
+        "وهو قسمان: ظاهر، ومضمر. فالظاهر ما تقدم، والمضمر قسمان: متصل ومنفصل.",
+        "المتصل اثنا عشر: ضربني، ضربنا، ضربك، ضربكِ، ضربكما، ضربكم، ضربكن، ضربه، ضربها، ضربهما، ضربهم، ضربهن.",
+        "والمنفصل اثنا عشر: إياي، إيانا، إياك، إياكِ، إياكما، إياكم، إياكن، إياه، إياها، إياهما، إياهم، إياهن."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما المفعول به؟",
+          "promptId": "Apa itu maf'ul bih?",
+          "hint": "Sasaran perbuatan.",
+          "explanationAr": "المفعول به هو الاسم المنصوب الذي يقع عليه فعل الفاعل.",
+          "explanationId": "Maf'ul bih adalah isim mansub yang menjadi sasaran perbuatan fa'il.",
+          "choices": [
+            { "label": "A", "textAr": "الاسم المنصوب الذي يقع عليه فعل الفاعل", "descriptionId": "Sasaran fi'l", "isCorrect": true },
+            { "label": "B", "textAr": "الاسم المرفوع الذي يفعل", "descriptionId": "Itu fa'il", "isCorrect": false },
+            { "label": "C", "textAr": "الاسم المجرور بحرف", "descriptionId": "Itu majrur", "isCorrect": false },
+            { "label": "D", "textAr": "الاسم المنصوب الدال على الزمان", "descriptionId": "Itu zharaf zaman", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «ركبتُ الفرسَ»، ما إعراب «الفرسَ»؟",
+          "promptId": "Pada «ركبتُ الفرسَ», apa i'rab «الفرسَ»?",
+          "hint": "Yang ditunggangi.",
+          "explanationAr": "الفرسَ مفعول به منصوب بالفتحة الظاهرة.",
+          "explanationId": "الفرسَ adalah maf'ul bih mansub dengan fathah zhahirah.",
+          "choices": [
+            { "label": "A", "textAr": "مفعول به منصوب", "descriptionId": "Sasaran fi'il", "isCorrect": true },
+            { "label": "B", "textAr": "فاعل مرفوع", "descriptionId": "Fa'ilnya ta'", "isCorrect": false },
+            { "label": "C", "textAr": "حال منصوب", "descriptionId": "Bukan hal", "isCorrect": false },
+            { "label": "D", "textAr": "مجرور بالإضافة", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "إلى كم قسم ينقسم الضمير؟",
+          "promptId": "Dhamir terbagi menjadi berapa bagian dari sisi sambungnya?",
+          "hint": "Muttashil dan munfashil.",
+          "explanationAr": "الضمير ينقسم إلى متصل ومنفصل، ولكل منهما اثنا عشر لفظًا.",
+          "explanationId": "Dhamir terbagi menjadi muttashil dan munfashil, masing-masing dua belas bentuk.",
+          "choices": [
+            { "label": "A", "textAr": "متصل ومنفصل", "descriptionId": "Dua bagian", "isCorrect": true },
+            { "label": "B", "textAr": "ظاهر ومضمر فقط", "descriptionId": "Itu pembagian lain", "isCorrect": false },
+            { "label": "C", "textAr": "مرفوع ومنصوب فقط", "descriptionId": "Bukan pembagian utama ini", "isCorrect": false },
+            { "label": "D", "textAr": "ثلاثة أقسام", "descriptionId": "Tidak", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي ضمير نصب منفصل؟",
+          "promptId": "Manakah dhamir nasab munfashil?",
+          "hint": "Eiyaya, iyyaka, iyyahu...",
+          "explanationAr": "إياك ضمير نصب منفصل، من الضمائر المنفصلة الاثني عشر.",
+          "explanationId": "إياك adalah dhamir nasab munfashil, salah satu dari dua belas dhamir munfashil.",
+          "choices": [
+            { "label": "A", "textAr": "إياك", "descriptionId": "Dhamir nasab munfashil", "isCorrect": true },
+            { "label": "B", "textAr": "الكاف في ضربك", "descriptionId": "Muttashil", "isCorrect": false },
+            { "label": "C", "textAr": "أنتَ", "descriptionId": "Dhamir rafa' munfashil", "isCorrect": false },
+            { "label": "D", "textAr": "هو", "descriptionId": "Dhamir rafa' munfashil", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «ضربني»، ما موقع «الياء»؟",
+          "promptId": "Pada «ضربني», apa posisi «ya'»?",
+          "hint": "Nun wiqayah melindungi fi'l, ya' adalah dhamir.",
+          "explanationAr": "الياء ضمير متصل مبني على السكون في محل نصب مفعول به، والنون للوقاية.",
+          "explanationId": "Ya' adalah dhamir muttashil mabni sukun pada posisi nasab maf'ul bih; nun adalah nun wiqayah.",
+          "choices": [
+            { "label": "A", "textAr": "في محل نصب مفعول به", "descriptionId": "Maf'ul bih", "isCorrect": true },
+            { "label": "B", "textAr": "في محل رفع فاعل", "descriptionId": "Bukan fa'il", "isCorrect": false },
+            { "label": "C", "textAr": "في محل جر", "descriptionId": "Bukan jar", "isCorrect": false },
+            { "label": "D", "textAr": "لا محل لها", "descriptionId": "Ada mahall", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "المنادى",
+      "content": [
+        "المنادى اسم يُطلب إقباله بحرف نائب مناب «أدعو».",
+        "حروف النداء خمسة: يا، وأيا، وهيا، وأي، والهمزة.",
+        "أنواع المنادى خمسة: المفرد العلم، والنكرة المقصودة، والنكرة غير المقصودة، والمضاف، والمضارع للمضاف.",
+        "المفرد العلم والنكرة المقصودة يُبنيان على ما يُرفعان به، نحو: يا زيدُ، يا رجلُ (لمعين).",
+        "والثلاثة الباقية منصوبة، نحو: يا عبدَ اللهِ، يا طالعًا جبلًا، يا غافلًا."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما المنادى؟",
+          "promptId": "Apa itu munada?",
+          "hint": "Dipanggil dengan huruf nida'.",
+          "explanationAr": "المنادى اسم يُطلب إقباله بحرف نائب مناب «أدعو».",
+          "explanationId": "Munada adalah isim yang diminta menghadap dengan huruf nida' yang menggantikan «أدعو».",
+          "choices": [
+            { "label": "A", "textAr": "اسم يُطلب إقباله بحرف نداء", "descriptionId": "Dipanggil", "isCorrect": true },
+            { "label": "B", "textAr": "اسم يقع عليه الفعل", "descriptionId": "Maf'ul bih", "isCorrect": false },
+            { "label": "C", "textAr": "اسم يدل على زمان", "descriptionId": "Zharaf", "isCorrect": false },
+            { "label": "D", "textAr": "اسم يبين الهيئة", "descriptionId": "Hal", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "كم أنواع المنادى؟",
+          "promptId": "Ada berapa jenis munada?",
+          "hint": "Lima jenis.",
+          "explanationAr": "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة، والنكرة غير المقصودة، والمضاف، والمضارع للمضاف.",
+          "explanationId": "Munada ada lima jenis.",
+          "choices": [
+            { "label": "A", "textAr": "خمسة", "descriptionId": "Lima", "isCorrect": true },
+            { "label": "B", "textAr": "ثلاثة", "descriptionId": "Kurang", "isCorrect": false },
+            { "label": "C", "textAr": "أربعة", "descriptionId": "Kurang", "isCorrect": false },
+            { "label": "D", "textAr": "ستة", "descriptionId": "Lebih", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «يا محمدُ»، ما إعراب «محمدُ»؟",
+          "promptId": "Pada «يا محمدُ», apa i'rab «محمدُ»?",
+          "hint": "Mufrad 'alam.",
+          "explanationAr": "محمدُ منادى مبني على الضم في محل نصب لأنه مفرد علم.",
+          "explanationId": "محمدُ adalah munada mabni dhammah pada posisi nasab karena mufrad 'alam.",
+          "choices": [
+            { "label": "A", "textAr": "منادى مبني على الضم في محل نصب", "descriptionId": "Mufrad 'alam", "isCorrect": true },
+            { "label": "B", "textAr": "منصوب بالفتحة", "descriptionId": "Itu mudhaf", "isCorrect": false },
+            { "label": "C", "textAr": "مرفوع فاعل", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "مجرور", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما إعراب المنادى المضاف؟",
+          "promptId": "Apa i'rab munada mudhaf?",
+          "hint": "Berbeda dengan mufrad 'alam.",
+          "explanationAr": "المنادى المضاف منصوب، نحو: يا عبدَ اللهِ.",
+          "explanationId": "Munada mudhaf mansub, seperti يا عبدَ اللهِ.",
+          "choices": [
+            { "label": "A", "textAr": "منصوب", "descriptionId": "Mansub", "isCorrect": true },
+            { "label": "B", "textAr": "مبني على الضم", "descriptionId": "Itu mufrad 'alam/nakirah maqshudah", "isCorrect": false },
+            { "label": "C", "textAr": "مجرور", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "مرفوع", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي من حروف النداء؟",
+          "promptId": "Manakah huruf nida'?",
+          "hint": "Yang paling umum ya.",
+          "explanationAr": "من حروف النداء: يا، وأيا، وهيا، وأي، والهمزة.",
+          "explanationId": "Huruf nida' antara lain يا, أيا, هيا, أي, dan hamzah.",
+          "choices": [
+            { "label": "A", "textAr": "يا", "descriptionId": "Huruf nida'", "isCorrect": true },
+            { "label": "B", "textAr": "هل", "descriptionId": "Huruf istifham", "isCorrect": false },
+            { "label": "C", "textAr": "قد", "descriptionId": "Huruf tahqiq", "isCorrect": false },
+            { "label": "D", "textAr": "لن", "descriptionId": "Huruf nasab", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "الظرف",
+      "content": [
+        "الظرف اسم منصوب يدل على زمان أو مكان، ويُقدّر بـ«في».",
+        "ظرف الزمان: ما دل على وقت، نحو: يومًا، ليلةً، صباحًا، مساءً، أبدًا، غدًا.",
+        "ظرف المكان: ما دل على مكان، نحو: أمامَ، خلفَ، فوقَ، تحتَ، عندَ، معَ.",
+        "والظرف قد يكون متصرفًا (يُستعمل ظرفًا وغير ظرف) وغير متصرف (لا يُستعمل إلا ظرفًا أو شبهه).",
+        "نحو: صمتُ يومًا (زمان)، وجلستُ أمامَ المعلمِ (مكان)."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما الظرف؟",
+          "promptId": "Apa itu zharaf?",
+          "hint": "Keterangan waktu atau tempat, ditakdirkan dengan «في».",
+          "explanationAr": "الظرف اسم منصوب يدل على زمان أو مكان، ويُقدّر بـ«في».",
+          "explanationId": "Zharaf adalah isim mansub yang menunjukkan waktu atau tempat, ditakdirkan dengan «في».",
+          "choices": [
+            { "label": "A", "textAr": "اسم منصوب يدل على زمان أو مكان", "descriptionId": "Keterangan waktu/tempat", "isCorrect": true },
+            { "label": "B", "textAr": "اسم مرفوع يدل على فاعل", "descriptionId": "Itu fa'il", "isCorrect": false },
+            { "label": "C", "textAr": "اسم مجرور بحرف", "descriptionId": "Itu majrur", "isCorrect": false },
+            { "label": "D", "textAr": "فعل يدل على أمر", "descriptionId": "Itu fi'l amr", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «صمتُ يومًا»، ما نوع «يومًا»؟",
+          "promptId": "Pada «صمتُ يومًا», apa jenis «يومًا»?",
+          "hint": "Menunjukkan waktu.",
+          "explanationAr": "يومًا ظرف زمان منصوب بالفتحة.",
+          "explanationId": "يومًا adalah zharaf zaman mansub dengan fathah.",
+          "choices": [
+            { "label": "A", "textAr": "ظرف زمان", "descriptionId": "Keterangan waktu", "isCorrect": true },
+            { "label": "B", "textAr": "ظرف مكان", "descriptionId": "Bukan tempat", "isCorrect": false },
+            { "label": "C", "textAr": "مفعول به", "descriptionId": "Bukan sasaran", "isCorrect": false },
+            { "label": "D", "textAr": "حال", "descriptionId": "Bukan keadaan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي ظرف مكان؟",
+          "promptId": "Manakah zharaf makan?",
+          "hint": "Menunjukkan tempat.",
+          "explanationAr": "أمامَ ظرف مكان يدل على الجهة، نحو: جلستُ أمامَ البيتِ.",
+          "explanationId": "أمامَ adalah zharaf makan yang menunjukkan arah/tempat, seperti جلستُ أمامَ البيتِ.",
+          "choices": [
+            { "label": "A", "textAr": "أمامَ", "descriptionId": "Zharaf makan", "isCorrect": true },
+            { "label": "B", "textAr": "يومًا", "descriptionId": "Zharaf zaman", "isCorrect": false },
+            { "label": "C", "textAr": "صباحًا", "descriptionId": "Zharaf zaman", "isCorrect": false },
+            { "label": "D", "textAr": "أبدًا", "descriptionId": "Zharaf zaman", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "بماذا يُقدّر الظرف؟",
+          "promptId": "Zharaf ditakdirkan dengan apa?",
+          "hint": "Huruf jar «في».",
+          "explanationAr": "الظرف يُقدّر بـ«في»، فـ«صمتُ يومًا» أي في يومٍ.",
+          "explanationId": "Zharaf ditakdirkan dengan «في»; صمتُ يومًا maknanya di suatu hari.",
+          "choices": [
+            { "label": "A", "textAr": "في", "descriptionId": "Ditakdirkan dengan fi", "isCorrect": true },
+            { "label": "B", "textAr": "من", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "C", "textAr": "إلى", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "على", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما إعراب الظرف؟",
+          "promptId": "Apa i'rab zharaf?",
+          "hint": "Termasuk mansubat.",
+          "explanationAr": "الظرف منصوب على الظرفية، وعلامة نصبه الفتحة.",
+          "explanationId": "Zharaf mansub 'ala zharfiyyah, tandanya fathah.",
+          "choices": [
+            { "label": "A", "textAr": "منصوب على الظرفية", "descriptionId": "Nasab zharfiyyah", "isCorrect": true },
+            { "label": "B", "textAr": "مرفوع", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "C", "textAr": "مجرور دائمًا", "descriptionId": "Asalnya mansub", "isCorrect": false },
+            { "label": "D", "textAr": "مجزوم", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "الحال",
+      "content": [
+        "الحال اسم نكرة منصوب يبين هيئة صاحبه عند وقوع الفعل.",
+        "نحو: جاءَ زيدٌ راكبًا، فـ«راكبًا» حال يبين هيئة زيد عند المجيء.",
+        "وصاحب الحال يجب أن يكون معرفة في الغالب.",
+        "والحال قد يكون مفردًا، أو جملة، أو شبه جملة (جار ومجرور أو ظرف).",
+        "وعامل الحال هو الفعل أو ما فيه معنى الفعل، نحو: هذا زيدٌ قائمًا (الإشارة فيها معنى الفعل)."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما الحال؟",
+          "promptId": "Apa itu hal?",
+          "hint": "Menjelaskan keadaan/heyyah.",
+          "explanationAr": "الحال اسم نكرة منصوب يبين هيئة صاحبه عند وقوع الفعل.",
+          "explanationId": "Hal adalah isim nakirah mansub yang menjelaskan keadaan shahibul hal saat fi'il terjadi.",
+          "choices": [
+            { "label": "A", "textAr": "اسم نكرة منصوب يبين الهيئة", "descriptionId": "Penjelas keadaan", "isCorrect": true },
+            { "label": "B", "textAr": "اسم معرفة مرفوع", "descriptionId": "Hal itu nakirah mansub", "isCorrect": false },
+            { "label": "C", "textAr": "اسم مجرور بحرف", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "فعل مضارع منصوب", "descriptionId": "Hal itu isim/syibh jumlah", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «جاءَ زيدٌ راكبًا»، ما «راكبًا»؟",
+          "promptId": "Pada «جاءَ زيدٌ راكبًا», apa «راكبًا»?",
+          "hint": "Menjelaskan keadaan Zaid saat datang.",
+          "explanationAr": "راكبًا حال منصوب بالفتحة، وصاحب الحال هو زيدٌ.",
+          "explanationId": "راكبًا adalah hal mansub dengan fathah; shahibul hal-nya Zaid.",
+          "choices": [
+            { "label": "A", "textAr": "حال منصوب", "descriptionId": "Keadaan saat datang", "isCorrect": true },
+            { "label": "B", "textAr": "مفعول به", "descriptionId": "Bukan sasaran", "isCorrect": false },
+            { "label": "C", "textAr": "نعت", "descriptionId": "Bukan na'at", "isCorrect": false },
+            { "label": "D", "textAr": "خبر", "descriptionId": "Bukan khabar", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما شرط الحال؟",
+          "promptId": "Apa syarat hal?",
+          "hint": "Hal nakirah, shahibul hal ma'rifah.",
+          "explanationAr": "يشترط في الحال أن يكون نكرة، وفي صاحبه أن يكون معرفة غالبًا.",
+          "explanationId": "Syarat hal adalah nakirah, dan shahibul hal-nya umumnya ma'rifah.",
+          "choices": [
+            { "label": "A", "textAr": "أن يكون نكرة وصاحبه معرفة غالبًا", "descriptionId": "Nakirah, shahib ma'rifah", "isCorrect": true },
+            { "label": "B", "textAr": "أن يكون معرفة وصاحبه نكرة", "descriptionId": "Kebalikannya", "isCorrect": false },
+            { "label": "C", "textAr": "أن يكون فعلًا ماضيًا", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "أن يكون مجرورًا", "descriptionId": "Mansub", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما أنواع الحال؟",
+          "promptId": "Apa saja jenis hal?",
+          "hint": "Mufrad, jumlah, syibh jumlah.",
+          "explanationAr": "الحال يأتي مفردًا، أو جملة، أو شبه جملة.",
+          "explanationId": "Hal bisa berupa mufrad, jumlah, atau syibh jumlah.",
+          "choices": [
+            { "label": "A", "textAr": "مفرد وجملة وشبه جملة", "descriptionId": "Tiga jenis", "isCorrect": true },
+            { "label": "B", "textAr": "مرفوع ومنصوب فقط", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "C", "textAr": "ماضٍ ومضارع", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "اسم وفعل فقط", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "من صاحب الحال في «جاءَ زيدٌ راكبًا»؟",
+          "promptId": "Siapa shahibul hal pada «جاءَ زيدٌ راكبًا»?",
+          "hint": "Yang keadaannya dijelaskan.",
+          "explanationAr": "صاحب الحال هو زيدٌ، لأنه الذي وُصفت هيئته بالركوب.",
+          "explanationId": "Shahibul hal adalah Zaid, karena dialah yang keadaannya dijelaskan sedang berkendara.",
+          "choices": [
+            { "label": "A", "textAr": "زيدٌ", "descriptionId": "Shahibul hal", "isCorrect": true },
+            { "label": "B", "textAr": "جاءَ", "descriptionId": "Fi'l", "isCorrect": false },
+            { "label": "C", "textAr": "راكبًا", "descriptionId": "Hal-nya sendiri", "isCorrect": false },
+            { "label": "D", "textAr": "لا صاحب له", "descriptionId": "Ada", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "التمييز",
+      "content": [
+        "التمييز اسم نكرة منصوب يزيل الإبهام عن ذات مذكورة أو مقدرة.",
+        "تمييز الذات المذكورة يكون بعد المقادير والأعداد، نحو: اشتريتُ رطلًا زيتًا، وعندي عشرون كتابًا.",
+        "تمييز الذات المقدرة يكون بعد ما يدل على تعجب أو مدح أو ذم أو نحو ذلك، نحو: اشتعلَ الرأسُ شيبًا، وطابَ زيدٌ نفسًا.",
+        "والفرق بينه وبين الحال: الحال يبين هيئة، والتمييز يبين ذاتًا.",
+        "والتمييز لا يكون إلا نكرة ولا يكون إلا منصوبًا."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما التمييز؟",
+          "promptId": "Apa itu tamyiz?",
+          "hint": "Menghilangkan kesamaran dzat.",
+          "explanationAr": "التمييز اسم نكرة منصوب يزيل الإبهام عن ذات مذكورة أو مقدرة.",
+          "explanationId": "Tamyiz adalah isim nakirah mansub yang menghilangkan kesamaran dari dzat yang disebut atau ditakdirkan.",
+          "choices": [
+            { "label": "A", "textAr": "اسم نكرة منصوب يزيل الإبهام عن ذات", "descriptionId": "Penjelas dzat", "isCorrect": true },
+            { "label": "B", "textAr": "اسم يبين هيئة صاحبه", "descriptionId": "Itu hal", "isCorrect": false },
+            { "label": "C", "textAr": "اسم منصوب يدل على زمان", "descriptionId": "Itu zharaf", "isCorrect": false },
+            { "label": "D", "textAr": "اسم مجرور بالإضافة", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «اشتريتُ رطلًا زيتًا»، ما «زيتًا»؟",
+          "promptId": "Pada «اشتريتُ رطلًا زيتًا», apa «زيتًا»?",
+          "hint": "Menjelaskan jenis satuan rithl.",
+          "explanationAr": "زيتًا تمييز منصوب يبين المقصود بالرطل.",
+          "explanationId": "زيتًا adalah tamyiz mansub yang menjelaskan yang dimaksud dengan rithl.",
+          "choices": [
+            { "label": "A", "textAr": "تمييز منصوب", "descriptionId": "Penjelas dzat", "isCorrect": true },
+            { "label": "B", "textAr": "حال منصوب", "descriptionId": "Bukan keadaan", "isCorrect": false },
+            { "label": "C", "textAr": "مفعول به", "descriptionId": "Bukan sasaran", "isCorrect": false },
+            { "label": "D", "textAr": "نعت", "descriptionId": "Bukan na'at", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما الفرق بين التمييز والحال؟",
+          "promptId": "Apa beda tamyiz dan hal?",
+          "hint": "Dzat vs heyyah.",
+          "explanationAr": "التمييز يبين ذاتًا، والحال يبين هيئة.",
+          "explanationId": "Tamyiz menjelaskan dzat, hal menjelaskan heyyah (keadaan).",
+          "choices": [
+            { "label": "A", "textAr": "التمييز للذات والحال للهيئة", "descriptionId": "Beda utama", "isCorrect": true },
+            { "label": "B", "textAr": "لا فرق", "descriptionId": "Ada", "isCorrect": false },
+            { "label": "C", "textAr": "التمييز للهيئة والحال للذات", "descriptionId": "Terbalik", "isCorrect": false },
+            { "label": "D", "textAr": "كلاهما للزمان", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "«عندي عشرون كتابًا» — ما نوع التمييز؟",
+          "promptId": "Pada «عندي عشرون كتابًا», apa jenis tamyiz-nya?",
+          "hint": "Setelah bilangan.",
+          "explanationAr": "كتابًا تمييز عدد (ذات مذكورة)، لأنه جاء بعد عدد يفسره.",
+          "explanationId": "كتابًا adalah tamyiz 'adad (dzat yang disebut), karena datang setelah bilangan yang dijelaskannya.",
+          "choices": [
+            { "label": "A", "textAr": "تمييز ذات مذكورة (عدد)", "descriptionId": "Penjelas bilangan", "isCorrect": true },
+            { "label": "B", "textAr": "تمييز ذات مقدرة", "descriptionId": "Bukan ini", "isCorrect": false },
+            { "label": "C", "textAr": "حال", "descriptionId": "Bukan hal", "isCorrect": false },
+            { "label": "D", "textAr": "مفعول به", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما حكم التمييز من حيث الإعراب؟",
+          "promptId": "Bagaimana hukum i'rab tamyiz?",
+          "hint": "Selalu mansub.",
+          "explanationAr": "التمييز لا يكون إلا منصوبًا، ولا يكون إلا نكرة.",
+          "explanationId": "Tamyiz selalu mansub dan selalu nakirah.",
+          "choices": [
+            { "label": "A", "textAr": "منصوب دائمًا", "descriptionId": "Selalu mansub", "isCorrect": true },
+            { "label": "B", "textAr": "مرفوع دائمًا", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "C", "textAr": "مجرور دائمًا", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "D", "textAr": "يتغير حسب العوامل", "descriptionId": "Tetap mansub", "isCorrect": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

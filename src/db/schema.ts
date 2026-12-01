@@ -119,6 +119,27 @@ export const lessons = pgTable(
   (table) => [index("lessons_chapter_id_idx").on(table.chapterId)],
 );
 
+export const lessonProgress = pgTable(
+  "lesson_progress",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    lessonId: uuid("lesson_id")
+      .notNull()
+      .references(() => lessons.id, { onDelete: "cascade" }),
+    status: text("status").default("terkunci").notNull(),
+    bestScore: integer("best_score"),
+    questionCount: integer("question_count").default(0).notNull(),
+    ...timestamps,
+  },
+  (table) => [
+    index("lesson_progress_user_id_idx").on(table.userId),
+    uniqueIndex("lesson_progress_user_lesson_unique").on(table.userId, table.lessonId),
+  ],
+);
+
 export const questions = pgTable(
   "questions",
   {

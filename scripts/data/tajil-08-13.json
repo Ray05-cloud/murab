@@ -1,0 +1,390 @@
+{
+  "book": "tajil-an-nada",
+  "chapters": [
+    {
+      "chapterTitle": "كان وأخواتها",
+      "content": [
+        "كان وأخواتها أفعال ناسخة تدخل على الجملة الاسمية، فترفع المبتدأ ويسمى اسمها، وتنصب الخبر ويسمى خبرها.",
+        "أخوات كان: أصبح، أضحى، ظل، أمسى، بات، صار، ليس، وما زال، وما انفك، وما فتئ، وما برح، وما دام.",
+        "نحو: كانَ زيدٌ قائمًا، وأصبحَ الجوُّ معتدلًا، وليسَ الكسلُ محمودًا.",
+        "وتعمل هذه الأفعال بشرط، فـ«ما دام» لا تعمل إلا إذا تقدمها ما المصدرية الظرفية، نحو: لا أجلسُ ما دامَ زيدٌ جالسًا.",
+        "وقد تتصرف كان وأخواتها (ما عدا ليس وما دام) فتأتي مضارعًا وأمرًا، نحو: كنْ مجتهدًا."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما عمل كان وأخواتها؟",
+          "promptId": "Apa amal كان dan saudaranya?",
+          "hint": "Kebalikan dari إن وأخواتها.",
+          "explanationAr": "كان وأخواتها ترفع الاسم وتنصب الخبر، نحو: كانَ زيدٌ قائمًا.",
+          "explanationId": "كان dan saudaranya me-rafa'-kan isim dan me-nasab-kan khabar, seperti كانَ زيدٌ قائمًا.",
+          "choices": [
+            { "label": "A", "textAr": "ترفع الاسم وتنصب الخبر", "descriptionId": "Rafa' isim, nasab khabar", "isCorrect": true },
+            { "label": "B", "textAr": "تنصب الاسم وترفع الخبر", "descriptionId": "Itu إن وأخواتها", "isCorrect": false },
+            { "label": "C", "textAr": "تجر الاسم", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "تجزم الفعلين", "descriptionId": "Itu alat syarat", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «كانَ الجوُّ معتدلًا»، ما إعراب «معتدلًا»؟",
+          "promptId": "Pada «كانَ الجوُّ معتدلًا», apa i'rab «معتدلًا»?",
+          "hint": "Ia khabar كان.",
+          "explanationAr": "معتدلًا خبر كان منصوب بالفتحة.",
+          "explanationId": "معتدلًا adalah khabar كان, mansub dengan fathah.",
+          "choices": [
+            { "label": "A", "textAr": "خبر كان منصوب", "descriptionId": "Khabar كان mansub", "isCorrect": true },
+            { "label": "B", "textAr": "اسم كان مرفوع", "descriptionId": "Isimnya الجوُّ", "isCorrect": false },
+            { "label": "C", "textAr": "فاعل مرفوع", "descriptionId": "Bukan fa'il", "isCorrect": false },
+            { "label": "D", "textAr": "حال منصوب", "descriptionId": "Bukan hal", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي من أخوات كان؟",
+          "promptId": "Manakah yang termasuk saudara كان?",
+          "hint": "Seperti أصبح، صار، ليس، ما زال.",
+          "explanationAr": "من أخوات كان: أصبح، أضحى، ظل، أمسى، بات، صار، ليس، وما زال وأخواتها.",
+          "explanationId": "Saudara كان antara lain أصبح, صار, ليس, ما زال, dll.",
+          "choices": [
+            { "label": "A", "textAr": "أصبحَ", "descriptionId": "Saudara كان", "isCorrect": true },
+            { "label": "B", "textAr": "إنَّ", "descriptionId": "Saudara إنّ (huruf)", "isCorrect": false },
+            { "label": "C", "textAr": "ظنَّ", "descriptionId": "Fi'l zhan", "isCorrect": false },
+            { "label": "D", "textAr": "ذهبَ", "descriptionId": "Fi'l biasa, bukan nasikh", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما شرط عمل «ما دام»؟",
+          "promptId": "Apa syarat amal «ما دام»?",
+          "hint": "Harus didahului ما mashdariyyah zharfiyyah.",
+          "explanationAr": "لا تعمل «ما دام» إلا إذا تقدمها ما المصدرية الظرفية، نحو: اجلسْ ما دامَ زيدٌ جالسًا.",
+          "explanationId": "«ما دام» hanya beramal jika didahului ما mashdariyyah zharfiyyah, seperti اجلسْ ما دامَ زيدٌ جالسًا.",
+          "choices": [
+            { "label": "A", "textAr": "أن يتقدمها ما المصدرية الظرفية", "descriptionId": "Syarat khusus ما دام", "isCorrect": true },
+            { "label": "B", "textAr": "أن يكون خبرها جملة", "descriptionId": "Bukan syarat ini", "isCorrect": false },
+            { "label": "C", "textAr": "أن يكون اسمها نكرة", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "D", "textAr": "لا شرط لعملها", "descriptionId": "Ada syaratnya", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "هل تتصرف كان وأخواتها؟",
+          "promptId": "Apakah كان dan saudaranya bisa ditashrif?",
+          "hint": "Kecuali ليس dan ما دام.",
+          "explanationAr": "تتصرف كان وأخواتها ما عدا ليس وما دام، فتأتي ماضيًا ومضارعًا وأمرًا.",
+          "explanationId": "كان dan saudaranya bisa ditashrif kecuali ليس dan ما دام; bisa menjadi madhi, mudhari', dan amr.",
+          "choices": [
+            { "label": "A", "textAr": "نعم، ما عدا ليس وما دام", "descriptionId": "Bisa ditashrif kecuali dua", "isCorrect": true },
+            { "label": "B", "textAr": "لا تتصرف أبدًا", "descriptionId": "Sebagian bisa", "isCorrect": false },
+            { "label": "C", "textAr": "تتصرف كلها بلا استثناء", "descriptionId": "ليس dan ما دام tidak", "isCorrect": false },
+            { "label": "D", "textAr": "لا يتصرف إلا كان فقط", "descriptionId": "Yang lain juga bisa", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "إن وأخواتها",
+      "content": [
+        "إن وأخواتها حروف ناسخة تدخل على الجملة الاسمية، فتنصب المبتدأ ويسمى اسمها، وترفع الخبر ويسمى خبرها.",
+        "وهي: إنَّ، وأنَّ، وكأنَّ، ولكنَّ، وليتَ، ولعلَّ.",
+        "معانيها: إنَّ وأنَّ للتوكيد، كأنَّ للتشبيه، لكنَّ للاستدراك، ليتَ للتمني، لعلَّ للترجي أو التوقع.",
+        "نحو: إنَّ اللهَ غفورٌ، ليتَ الشبابَ يعودُ، لعلَّ المطرَ نازلٌ.",
+        "إذا دخلت هذه الحروف على الجملة بطل عمل المبتدأ والخبر الأصلي وحل محلهما عملها."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما عمل إن وأخواتها؟",
+          "promptId": "Apa amal إن dan saudaranya?",
+          "hint": "Kebalikan dari كان.",
+          "explanationAr": "تنصب الاسم وترفع الخبر، نحو: إنَّ اللهَ غفورٌ.",
+          "explanationId": "Menasabkan isim dan me-rafa'-kan khabar, seperti إنَّ اللهَ غفورٌ.",
+          "choices": [
+            { "label": "A", "textAr": "تنصب الاسم وترفع الخبر", "descriptionId": "Nasab isim, rafa' khabar", "isCorrect": true },
+            { "label": "B", "textAr": "ترفع الاسم وتنصب الخبر", "descriptionId": "Itu كان وأخواتها", "isCorrect": false },
+            { "label": "C", "textAr": "تجر الاسم فقط", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "لا عمل لها", "descriptionId": "Punya amal", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما معنى «ليتَ»؟",
+          "promptId": "Apa makna «ليتَ»?",
+          "hint": "Untuk mengharap sesuatu yang sulit atau mustahil.",
+          "explanationAr": "ليتَ للتمني، نحو: ليتَ الشبابَ يعودُ يومًا.",
+          "explanationId": "ليتَ bermakna tamanni (berangan-angan), seperti ليتَ الشبابَ يعودُ يومًا.",
+          "choices": [
+            { "label": "A", "textAr": "التمني", "descriptionId": "Berangan-angan", "isCorrect": true },
+            { "label": "B", "textAr": "التوكيد", "descriptionId": "Itu إنَّ/أنَّ", "isCorrect": false },
+            { "label": "C", "textAr": "التشبيه", "descriptionId": "Itu كأنَّ", "isCorrect": false },
+            { "label": "D", "textAr": "الاستدراك", "descriptionId": "Itu لكنَّ", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «لعلَّ المطرَ نازلٌ»، ما معنى «لعلَّ»؟",
+          "promptId": "Pada «لعلَّ المطرَ نازلٌ», apa makna «لعلَّ»?",
+          "hint": "Harapan yang mungkin terjadi.",
+          "explanationAr": "لعلَّ للترجي والتوقع، أي رجاء نزول المطر.",
+          "explanationId": "لعلَّ bermakna tarajji/tawaqqu' (harapan/kemungkinan), yaitu berharap hujan turun.",
+          "choices": [
+            { "label": "A", "textAr": "الترجي والتوقع", "descriptionId": "Harapan/kemungkinan", "isCorrect": true },
+            { "label": "B", "textAr": "التمني المستحيل", "descriptionId": "Itu ليتَ", "isCorrect": false },
+            { "label": "C", "textAr": "التوكيد", "descriptionId": "Itu إنَّ", "isCorrect": false },
+            { "label": "D", "textAr": "الاستدراك", "descriptionId": "Itu لكنَّ", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «إنَّ اللهَ غفورٌ»، ما إعراب «اللهَ»؟",
+          "promptId": "Pada «إنَّ اللهَ غفورٌ», apa i'rab «اللهَ»?",
+          "hint": "إنّ menasabkan isim.",
+          "explanationAr": "اللهَ اسم إنّ منصوب بالفتحة.",
+          "explanationId": "اللهَ adalah isim إنّ, mansub dengan fathah.",
+          "choices": [
+            { "label": "A", "textAr": "اسم إنّ منصوب", "descriptionId": "Mansub karena إنّ", "isCorrect": true },
+            { "label": "B", "textAr": "خبر إنّ مرفوع", "descriptionId": "Khabarnya غفورٌ", "isCorrect": false },
+            { "label": "C", "textAr": "مبتدأ مرفوع", "descriptionId": "Sudah dinasakh oleh إنّ", "isCorrect": false },
+            { "label": "D", "textAr": "فاعل مرفوع", "descriptionId": "Bukan fa'il", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ حرف يفيد الاستدراك؟",
+          "promptId": "Huruf mana yang bermakna istidrak (pertentangan/perbaikan)?",
+          "hint": "Biasanya berarti «tetapi/akan tetapi».",
+          "explanationAr": "لكنَّ للاستدراك، نحو: جاءَ زيدٌ لكنَّ عمرًا غائبٌ.",
+          "explanationId": "لكنَّ bermakna istidrak, seperti جاءَ زيدٌ لكنَّ عمرًا غائبٌ.",
+          "choices": [
+            { "label": "A", "textAr": "لكنَّ", "descriptionId": "Istidrak", "isCorrect": true },
+            { "label": "B", "textAr": "إنَّ", "descriptionId": "Taukid", "isCorrect": false },
+            { "label": "C", "textAr": "كأنَّ", "descriptionId": "Tasybih", "isCorrect": false },
+            { "label": "D", "textAr": "لعلَّ", "descriptionId": "Tarajji", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "لا الثانية للجنس",
+      "content": [
+        "لا النافية للجنس: حرف يعمل عمل «إنَّ»، فتنصب الاسم وترفع الخبر.",
+        "نحو: لا رجلَ في الدارِ، لا طالبَ علمٍ مقصرٌ.",
+        "شروط عملها: أن يكون اسمها وخبرها نكرتين، وأن لا يفصل بينها وبين اسمها فاصل، وأن لا يدخل عليها جار.",
+        "فإذا تكررت «لا» جاز إعمالها أو إلغاؤها، نحو: لا حولَ ولا قوةَ إلا باللهِ.",
+        "اسم لا النافية للجنس يكون مبنيًا على ما يُنصب به إذا كان مفردًا، ومنصوبًا إذا كان مضافًا أو شبيهًا بالمضاف."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما عمل لا النافية للجنس؟",
+          "promptId": "Apa amal لا nafi lil-jinsi?",
+          "hint": "Sama seperti إنّ.",
+          "explanationAr": "تعمل عمل إنّ، فتنصب الاسم وترفع الخبر، نحو: لا رجلَ في الدارِ.",
+          "explanationId": "Beramal seperti إنّ: menasabkan isim dan me-rafa'-kan khabar, seperti لا رجلَ في الدارِ.",
+          "choices": [
+            { "label": "A", "textAr": "تنصب الاسم وترفع الخبر", "descriptionId": "Seperti إنّ", "isCorrect": true },
+            { "label": "B", "textAr": "ترفع الاسم وتنصب الخبر", "descriptionId": "Itu لا العاملة عمل ليس", "isCorrect": false },
+            { "label": "C", "textAr": "تجر الاسم", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "لا عمل لها", "descriptionId": "Ada amalnya", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «لا رجلَ في الدارِ»، ما إعراب «رجلَ»؟",
+          "promptId": "Pada «لا رجلَ في الدارِ», apa i'rab «رجلَ»?",
+          "hint": "Isim لا النافية للجنس yang mufrad.",
+          "explanationAr": "رجلَ اسم لا النافية للجنس مبني على الفتح في محل نصب.",
+          "explanationId": "رجلَ adalah isim لا nafi lil-jinsi, mabni dengan fathah pada posisi nasab.",
+          "choices": [
+            { "label": "A", "textAr": "اسم لا مبني على الفتح في محل نصب", "descriptionId": "Mufrad nakirah: mabni fathah", "isCorrect": true },
+            { "label": "B", "textAr": "فاعل مرفوع", "descriptionId": "Bukan fa'il", "isCorrect": false },
+            { "label": "C", "textAr": "مبتدأ مرفوع", "descriptionId": "Sudah dinasakh", "isCorrect": false },
+            { "label": "D", "textAr": "مجرور بحرف", "descriptionId": "Bukan majrur", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما شرط عمل لا النافية للجنس؟",
+          "promptId": "Apa syarat amal لا nafi lil-jinsi?",
+          "hint": "Isim dan khabarnya nakirah, tanpa pemisah.",
+          "explanationAr": "من شروطها: أن يكون الاسم والخبر نكرتين، وألا يفصل بينها وبين اسمها فاصل، وألا يدخل عليها جار.",
+          "explanationId": "Syaratnya: isim dan khabar nakirah, tidak ada pemisah antara لا dan isimnya, dan tidak didahului huruf jar.",
+          "choices": [
+            { "label": "A", "textAr": "أن يكون اسمها وخبرها نكرتين بلا فاصل", "descriptionId": "Nakirah dan tanpa pemisah", "isCorrect": true },
+            { "label": "B", "textAr": "أن يكون اسمها معرفة", "descriptionId": "Harus nakirah", "isCorrect": false },
+            { "label": "C", "textAr": "أن يكون خبرها جملة فعلية", "descriptionId": "Bukan syarat wajib ini", "isCorrect": false },
+            { "label": "D", "textAr": "أن تدخل على الفعل الماضي", "descriptionId": "Masuk pada isim", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "متى يبطل عمل لا النافية للجنس؟",
+          "promptId": "Kapan amal لا nafi lil-jinsi batal?",
+          "hint": "Jika syaratnya tidak terpenuhi.",
+          "explanationAr": "يبطل عملها إذا فُصل بينها وبين اسمها، أو إذا دخل عليها جار، أو إذا تكرر مع الإلغاء.",
+          "explanationId": "Amalnya batal jika ada pemisah antara لا dan isimnya, atau didahului huruf jar, atau syarat lain tidak terpenuhi.",
+          "choices": [
+            { "label": "A", "textAr": "إذا اختل شرط من شروطها", "descriptionId": "Syarat tidak terpenuhi", "isCorrect": true },
+            { "label": "B", "textAr": "لا يبطل عملها أبدًا", "descriptionId": "Bisa batal", "isCorrect": false },
+            { "label": "C", "textAr": "إذا كان خبرها مفردًا", "descriptionId": "Bukan sebab batal", "isCorrect": false },
+            { "label": "D", "textAr": "إذا كان اسمها نكرة", "descriptionId": "Justru syaratnya", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «لا طالبَ علمٍ مقصرٌ»، ما إعراب «طالبَ»؟",
+          "promptId": "Pada «لا طالبَ علمٍ مقصرٌ», apa i'rab «طالبَ»?",
+          "hint": "Ia mudhaf (bersambung dengan علمٍ).",
+          "explanationAr": "طالبَ اسم لا النافية للجنس منصوب بالفتحة لأنه مضاف.",
+          "explanationId": "طالبَ adalah isim لا nafi lil-jinsi, mansub dengan fathah karena ia mudhaf.",
+          "choices": [
+            { "label": "A", "textAr": "اسم لا منصوب لأنه مضاف", "descriptionId": "Mudhaf: mansub", "isCorrect": true },
+            { "label": "B", "textAr": "اسم لا مبني على الفتح", "descriptionId": "Mabni kalau mufrad", "isCorrect": false },
+            { "label": "C", "textAr": "فاعل مرفوع", "descriptionId": "Bukan fa'il", "isCorrect": false },
+            { "label": "D", "textAr": "مجرور بالإضافة", "descriptionId": "Bukan majrur", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "الفاعل",
+      "content": [
+        "الفاعل هو الاسم المرفوع المذكور قبله فعله.",
+        "نحو: قامَ زيدٌ، ويقومُ زيدٌ، وقامَ الزيدانِ، وقامَ الزيدونَ.",
+        "والفاعل قسمان: ظاهر، ومضمر.",
+        "فالظاهر نحو ما تقدم، والمضمر اثنا عشر: ضربتُ، ضربنا، ضربتَ، ضربتِ، ضربتما، ضربتم، ضربتن، ضربَ، ضربتْ، ضربا، ضربوا، ضربنَ.",
+        "والفاعل لا يتقدم على فعله، وإذا كان مؤنثًا أُنث فعله، نحو: قامتْ هندٌ."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما تعريف الفاعل؟",
+          "promptId": "Apa definisi fa'il?",
+          "hint": "Pelaku yang disebut setelah fi'il.",
+          "explanationAr": "الفاعل هو الاسم المرفوع المذكور قبله فعله، نحو: قامَ زيدٌ.",
+          "explanationId": "Fa'il adalah isim marfu' yang sebelumnya disebut fi'il-nya, seperti زيدٌ pada قامَ زيدٌ.",
+          "choices": [
+            { "label": "A", "textAr": "الاسم المرفوع المذكور قبله فعله", "descriptionId": "Pelaku setelah fi'il", "isCorrect": true },
+            { "label": "B", "textAr": "الاسم المنصوب الواقع عليه الفعل", "descriptionId": "Itu maf'ul bih", "isCorrect": false },
+            { "label": "C", "textAr": "الاسم المجرور بحرف", "descriptionId": "Itu majrur", "isCorrect": false },
+            { "label": "D", "textAr": "الاسم المرفوع الذي يبتدأ به", "descriptionId": "Itu mubtada", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «قامَ زيدٌ»، ما إعراب «زيدٌ»؟",
+          "promptId": "Pada «قامَ زيدٌ», apa i'rab «زيدٌ»?",
+          "hint": "Ia pelaku fi'l قامَ.",
+          "explanationAr": "زيدٌ فاعل مرفوع وعلامة رفعه الضمة الظاهرة.",
+          "explanationId": "زيدٌ adalah fa'il marfu' dengan dhammah zhahirah.",
+          "choices": [
+            { "label": "A", "textAr": "فاعل مرفوع بالضمة", "descriptionId": "Fa'il marfu'", "isCorrect": true },
+            { "label": "B", "textAr": "مفعول به منصوب", "descriptionId": "Bukan maf'ul", "isCorrect": false },
+            { "label": "C", "textAr": "مبتدأ مرفوع", "descriptionId": "Bukan mubtada", "isCorrect": false },
+            { "label": "D", "textAr": "خبر مرفوع", "descriptionId": "Bukan khabar", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما حكم الفعل إذا كان الفاعل مؤنثًا حقيقيًا؟",
+          "promptId": "Bagaimana hukum fi'il jika fa'il-nya muannats haqiqi?",
+          "hint": "Perhatikan قامتْ هندٌ.",
+          "explanationAr": "يجب تأنيث الفعل إذا كان الفاعل مؤنثًا حقيقيًا متصلًا، نحو: قامتْ هندٌ.",
+          "explanationId": "Fi'il wajib di-muannats-kan jika fa'il-nya muannats haqiqi dan bersambung, seperti قامتْ هندٌ.",
+          "choices": [
+            { "label": "A", "textAr": "يجب تأنيث الفعل", "descriptionId": "Wajib diberi ta' ta'nits", "isCorrect": true },
+            { "label": "B", "textAr": "يجب تذكير الفعل", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "C", "textAr": "لا يتغير الفعل", "descriptionId": "Berubah", "isCorrect": false },
+            { "label": "D", "textAr": "يحذف الفعل", "descriptionId": "Tidak", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي فاعل مضمر؟",
+          "promptId": "Manakah yang fa'il-nya dhamir (tersembunyi/tersambung)?",
+          "hint": "Lihat dhomir pada kata kerja ضربتُ.",
+          "explanationAr": "في «ضربتُ» التاء ضمير متصل في محل رفع فاعل.",
+          "explanationId": "Pada ضربتُ, ta' adalah dhamir muttashil pada posisi rafa' sebagai fa'il.",
+          "choices": [
+            { "label": "A", "textAr": "التاء في ضربتُ", "descriptionId": "Dhamir muttashil fa'il", "isCorrect": true },
+            { "label": "B", "textAr": "زيدٌ في قامَ زيدٌ", "descriptionId": "Fa'il zhahir", "isCorrect": false },
+            { "label": "C", "textAr": "الكتابَ في قرأتُ الكتابَ", "descriptionId": "Maf'ul bih", "isCorrect": false },
+            { "label": "D", "textAr": "في الدارِ", "descriptionId": "Jar majrur", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "هل يتقدم الفاعل على فعله؟",
+          "promptId": "Apakah fa'il boleh mendahului fi'il-nya?",
+          "hint": "Asalnya fa'il setelah fi'il.",
+          "explanationAr": "الأصل ألا يتقدم الفاعل على فعله، فإذا تقدم فهو مبتدأ غالبًا، نحو: زيدٌ قامَ.",
+          "explanationId": "Asalnya fa'il tidak mendahului fi'il-nya; jika mendahului biasanya menjadi mubtada, seperti زيدٌ قامَ.",
+          "choices": [
+            { "label": "A", "textAr": "الأصل ألا يتقدم، وإذا تقدم صار مبتدأ غالبًا", "descriptionId": "Asalnya setelah fi'il", "isCorrect": true },
+            { "label": "B", "textAr": "يجب أن يتقدم دائمًا", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "C", "textAr": "يتقدم ولا يتغير إعرابه أبدًا", "descriptionId": "Biasanya jadi mubtada", "isCorrect": false },
+            { "label": "D", "textAr": "لا علاقة له بترتيب الجملة", "descriptionId": "Ada pengaruhnya", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "النائب عن الفاعل",
+      "content": [
+        "نائب الفاعل هو الاسم المرفوع الذي لم يُذكر معه فاعله.",
+        "فإن كان الفعل ماضيًا ضُم أوله وكُسر ما قبل آخره، نحو: ضُرِبَ زيدٌ.",
+        "وإن كان مضارعًا ضُم أوله وفُتح ما قبل آخره، نحو: يُضرَبُ زيدٌ.",
+        "ونائب الفاعل قسمان: ظاهر، نحو: ضُرِبَ زيدٌ؛ ومضمر، نحو: ضُرِبتُ.",
+        "ويأخذ نائب الفاعل أحكام الفاعل من حيث الرفع والتأنيث والتثنية والجمع."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما تعريف نائب الفاعل؟",
+          "promptId": "Apa definisi naibul fa'il?",
+          "hint": "Ia menggantikan fa'il yang tidak disebut.",
+          "explanationAr": "نائب الفاعل هو الاسم المرفوع الذي لم يُذكر معه فاعله، نحو: ضُرِبَ زيدٌ.",
+          "explanationId": "Naibul fa'il adalah isim marfu' yang fa'il-nya tidak disebutkan, seperti زيدٌ pada ضُرِبَ زيدٌ.",
+          "choices": [
+            { "label": "A", "textAr": "الاسم المرفوع الذي لم يُذكر معه فاعله", "descriptionId": "Pengganti fa'il", "isCorrect": true },
+            { "label": "B", "textAr": "الاسم المنصوب الذي وقع عليه الفعل", "descriptionId": "Itu maf'ul bih sebelum mabni majhul", "isCorrect": false },
+            { "label": "C", "textAr": "الاسم المجرور بحرف", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "الفاعل الحقيقي", "descriptionId": "Fa'ilnya disembunyikan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "كيف يُبنى الفعل الماضي للمجهول؟",
+          "promptId": "Bagaimana bentuk fi'l madhi mabni majhul?",
+          "hint": "Dhammah awal, kasrah sebelum akhir.",
+          "explanationAr": "يُضم أوله ويُكسر ما قبل آخره، نحو: ضَرَبَ ← ضُرِبَ.",
+          "explanationId": "Awalnya didhammah dan huruf sebelum akhir dikasrah, seperti ضَرَبَ menjadi ضُرِبَ.",
+          "choices": [
+            { "label": "A", "textAr": "يُضم أوله ويُكسر ما قبل آخره", "descriptionId": "Dhumma awal, kasrah sebelum akhir", "isCorrect": true },
+            { "label": "B", "textAr": "يُفتح أوله ويُضم ما قبل آخره", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "C", "textAr": "يُكسر أوله ويُفتح ما قبل آخره", "descriptionId": "Ini pola mudhari'", "isCorrect": false },
+            { "label": "D", "textAr": "لا يتغير", "descriptionId": "Berubah", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "كيف يُبنى الفعل المضارع للمجهول؟",
+          "promptId": "Bagaimana bentuk fi'l mudhari' mabni majhul?",
+          "hint": "Dhammah awal, fathah sebelum akhir.",
+          "explanationAr": "يُضم أوله ويُفتح ما قبل آخره، نحو: يَضرِبُ ← يُضرَبُ.",
+          "explanationId": "Awalnya didhammah dan huruf sebelum akhir difathah, seperti يَضرِبُ menjadi يُضرَبُ.",
+          "choices": [
+            { "label": "A", "textAr": "يُضم أوله ويُفتح ما قبل آخره", "descriptionId": "Dhumma awal, fathah sebelum akhir", "isCorrect": true },
+            { "label": "B", "textAr": "يُضم أوله ويُكسر ما قبل آخره", "descriptionId": "Ini pola madhi", "isCorrect": false },
+            { "label": "C", "textAr": "يُفتح أوله فقط", "descriptionId": "Tidak tepat", "isCorrect": false },
+            { "label": "D", "textAr": "يُسكن آخره", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «ضُرِبَ زيدٌ»، ما إعراب «زيدٌ»؟",
+          "promptId": "Pada «ضُرِبَ زيدٌ», apa i'rab «زيدٌ»?",
+          "hint": "Fa'il tidak disebut, Zaid menggantikannya.",
+          "explanationAr": "زيدٌ نائب فاعل مرفوع وعلامة رفعه الضمة.",
+          "explanationId": "زيدٌ adalah naibul fa'il, marfu' dengan dhammah.",
+          "choices": [
+            { "label": "A", "textAr": "نائب فاعل مرفوع", "descriptionId": "Pengganti fa'il", "isCorrect": true },
+            { "label": "B", "textAr": "مفعول به منصوب", "descriptionId": "Bukan lagi maf'ul setelah mabni majhul", "isCorrect": false },
+            { "label": "C", "textAr": "فاعل مرفوع", "descriptionId": "Fa'ilnya tidak disebut", "isCorrect": false },
+            { "label": "D", "textAr": "مبتدأ مرفوع", "descriptionId": "Bukan mubtada", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما الأحكام التي يأخذها نائب الفاعل من الفاعل؟",
+          "promptId": "Hukum apa yang diambil naibul fa'il dari fa'il?",
+          "hint": "Rafa', ta'nits, tatsniyah, jam'.",
+          "explanationAr": "يأخذ نائب الفاعل أحكام الفاعل: الرفع، والتأنيث، والتثنية، والجمع.",
+          "explanationId": "Naibul fa'il mengambil hukum fa'il: rafa', ta'nits, tatsniyah, dan jam'.",
+          "choices": [
+            { "label": "A", "textAr": "الرفع والتأنيث والتثنية والجمع", "descriptionId": "Hukum-hukum fa'il", "isCorrect": true },
+            { "label": "B", "textAr": "النصب والجر فقط", "descriptionId": "Salah", "isCorrect": false },
+            { "label": "C", "textAr": "الجزم فقط", "descriptionId": "Jazm untuk fi'l", "isCorrect": false },
+            { "label": "D", "textAr": "لا يأخذ أي حكم", "descriptionId": "Mengambil hukum fa'il", "isCorrect": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

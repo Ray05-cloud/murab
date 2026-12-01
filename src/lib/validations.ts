@@ -17,5 +17,18 @@ export const daftarSchema = z
     path: ["confirmPassword"],
   });
 
+export const latihanSchema = z.object({
+  lessonId: z.uuid("Sub bab tidak valid"),
+  answers: z
+    .array(
+      z.object({
+        questionId: z.uuid("Soal tidak valid"),
+        choiceId: z.uuid("Pilihan tidak valid"),
+      }),
+    )
+    .min(1, "Pilih satu jawaban terlebih dahulu"),
+});
+
 export type MasukInput = z.infer<typeof masukSchema>;
 export type DaftarInput = z.infer<typeof daftarSchema>;
+export type LatihanInput = z.infer<typeof latihanSchema>;

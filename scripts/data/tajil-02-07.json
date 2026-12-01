@@ -1,0 +1,469 @@
+{
+  "book": "tajil-an-nada",
+  "chapters": [
+    {
+      "chapterTitle": "أقسام الاسم من حيث الإعراب والبناء",
+      "content": [
+        "الاسم قسمان من حيث الإعراب والبناء: معرب، ومبني.",
+        "المعرب: هو ما يتغير آخره بسبب تغير العوامل الداخلة عليه، نحو: جاءَ زيدٌ، رأيتُ زيدًا، مررتُ بزيدٍ.",
+        "والمبني: هو ما يلزم حالة واحدة في آخره، فلا يتغير باختلاف العوامل، نحو: هؤلاءِ، وهؤلاءِ، وهؤلاءِ.",
+        "فـ«هؤلاءِ» مبني على الكسر في محل رفع أو نصب أو جر.",
+        "والمعربات ثلاثة أقسام: الاسم، والفعل المضارع الذي لم تتصل به نون النسوة ولا نون التوكيد، وحرف «لا» النافية للجنس عند بعضهم."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما الاسم المعرب؟",
+          "promptId": "Apa itu isim mu'rab?",
+          "hint": "Perhatikan perubahan harakat akhirnya.",
+          "explanationAr": "المعرب هو ما يتغير آخره بسبب تغير العوامل الداخلة عليه، نحو: جاءَ زيدٌ، رأيتُ زيدًا.",
+          "explanationId": "Isim mu'rab adalah yang akhir katanya berubah karena berubahnya amil, seperti زيدٌ/زيدًا/زيدٍ.",
+          "choices": [
+            { "label": "A", "textAr": "ما يتغير آخره بتغير العوامل", "descriptionId": "Akhirnya berubah sesuai amil", "isCorrect": true },
+            { "label": "B", "textAr": "ما يلزم حالة واحدة", "descriptionId": "Itu mabni", "isCorrect": false },
+            { "label": "C", "textAr": "ما دل على حدث وزمان", "descriptionId": "Itu fi'l", "isCorrect": false },
+            { "label": "D", "textAr": "ما لا معنى له إلا مع غيره", "descriptionId": "Itu huruf", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما الاسم المبني؟",
+          "promptId": "Apa itu isim mabni?",
+          "hint": "Lawan dari mu'rab.",
+          "explanationAr": "المبني هو ما يلزم حالة واحدة في آخره ولا يتغير باختلاف العوامل، نحو: هؤلاءِ.",
+          "explanationId": "Isim mabni adalah yang akhir katanya tetap satu keadaan meski amil berubah, seperti هؤلاءِ.",
+          "choices": [
+            { "label": "A", "textAr": "ما يلزم حالة واحدة في آخره", "descriptionId": "Tetap pada satu keadaan", "isCorrect": true },
+            { "label": "B", "textAr": "ما يتغير آخره بالضمة والفتحة", "descriptionId": "Itu mu'rab", "isCorrect": false },
+            { "label": "C", "textAr": "ما يقبل التنوين دائمًا", "descriptionId": "Tidak selalu", "isCorrect": false },
+            { "label": "D", "textAr": "ما يكون مرفوعًا فقط", "descriptionId": "Tidak tepat", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «جاءَ هؤلاءِ ورأيتُ هؤلاءِ»، ما حكم «هؤلاءِ»؟",
+          "promptId": "Pada «جاءَ هؤلاءِ ورأيتُ هؤلاءِ», apa hukum «هؤلاءِ»?",
+          "hint": "Bentuknya tidak berubah meski posisinya beda.",
+          "explanationAr": "هؤلاءِ اسم إشارة مبني على الكسر في محل رفع فاعل، وفي محل نصب مفعول به.",
+          "explanationId": "هؤلاءِ adalah isim isyarah mabni dengan kasrah, pada posisi rafa' sebagai fa'il dan nasab sebagai maf'ul bih.",
+          "choices": [
+            { "label": "A", "textAr": "مبني على الكسر في محل إعراب مختلف", "descriptionId": "Mabni, tapi posisi i'rab berbeda", "isCorrect": true },
+            { "label": "B", "textAr": "معرب بالضمة ثم بالفتحة", "descriptionId": "Tidak berubah harakat", "isCorrect": false },
+            { "label": "C", "textAr": "مجرور دائمًا", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "D", "textAr": "منصوب دائمًا", "descriptionId": "Tidak", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي اسم معرب؟",
+          "promptId": "Manakah yang termasuk isim mu'rab?",
+          "hint": "Lihat mana yang bisa berubah harakat akhirnya.",
+          "explanationAr": "زيدٌ اسم معرب يتغير آخره: زيدٌ، زيدًا، زيدٍ. أما هذا وهؤلاءِ وأنا فمبنية.",
+          "explanationId": "زيدٌ adalah isim mu'rab yang berubah: زيدٌ/زيدًا/زيدٍ. Adapun هذا, هؤلاءِ, dan أنا adalah mabni.",
+          "choices": [
+            { "label": "A", "textAr": "هذا", "descriptionId": "Isim isyarah mabni", "isCorrect": false },
+            { "label": "B", "textAr": "زيدٌ", "descriptionId": "Isim mu'rab", "isCorrect": true },
+            { "label": "C", "textAr": "هؤلاءِ", "descriptionId": "Mabni", "isCorrect": false },
+            { "label": "D", "textAr": "أنا", "descriptionId": "Dhamir mabni", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أين يكون محل الإعراب للاسم المبني؟",
+          "promptId": "Di mana posisi i'rab pada isim mabni?",
+          "hint": "Ia mabni pada lafazh, tapi punya posisi dalam kalimat.",
+          "explanationAr": "الاسم المبني يلزم حالة واحدة لفظًا، ولكن له محل من الإعراب (رفع أو نصب أو جر) بحسب موقعه.",
+          "explanationId": "Isim mabni tetap pada satu bentuk secara lafazh, tetapi memiliki mahall i'rab (rafa'/nasab/jar) sesuai posisinya.",
+          "choices": [
+            { "label": "A", "textAr": "له محل إعراب بحسب موقعه", "descriptionId": "Ada mahall i'rab", "isCorrect": true },
+            { "label": "B", "textAr": "لا محل إعراب له أبدًا", "descriptionId": "Salah", "isCorrect": false },
+            { "label": "C", "textAr": "دائمًا في محل رفع", "descriptionId": "Tidak selalu", "isCorrect": false },
+            { "label": "D", "textAr": "يتغير لفظه لا محله", "descriptionId": "Kebalikannya", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "الاسم المبني على السكون",
+      "content": [
+        "من الأسماء المبنية: الضمائر، وأسماء الإشارة، والأسماء الموصولة، وأسماء الشرط، وأسماء الاستفهام، وبعض الظروف، وأسماء الأفعال، والأعداد المركبة.",
+        "الضمير: اسم مبني يدل على متكلم أو مخاطب أو غائب، نحو: أنا، نحن، أنتَ، هو.",
+        "واسم الإشارة: ما دل على معين بالإشارة، نحو: هذا، هذه، هؤلاءِ، ذلك.",
+        "والاسم الموصول: ما لا يتم جزءًا إلا بصلة، نحو: الذي، التي، الذين.",
+        "واسم الشرط: ما يجزم فعلين، نحو: مَن، ما، مهما.",
+        "واسم الاستفهام: ما يُسأل به، نحو: مَن، ما، أين، كيف."
+      ],
+      "questions": [
+        {
+          "promptAr": "أيّ الآتي من الضمائر؟",
+          "promptId": "Manakah yang termasuk dhamir?",
+          "hint": "Dhamir menunjukkan mutakallim, mukhatab, atau ghaib.",
+          "explanationAr": "أنا ضمير متكلم مبني، وهو من الأسماء المبنية.",
+          "explanationId": "أنا adalah dhamir mutakallim yang mabni, termasuk isim mabni.",
+          "choices": [
+            { "label": "A", "textAr": "أنا", "descriptionId": "Dhamir mutakallim", "isCorrect": true },
+            { "label": "B", "textAr": "زيدٌ", "descriptionId": "Isim mu'rab", "isCorrect": false },
+            { "label": "C", "textAr": "كتابٌ", "descriptionId": "Isim mu'rab", "isCorrect": false },
+            { "label": "D", "textAr": "مسجدٌ", "descriptionId": "Isim mu'rab", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما اسم الإشارة؟",
+          "promptId": "Apa itu isim isyarah?",
+          "hint": "Digunakan untuk menunjuk sesuatu.",
+          "explanationAr": "اسم الإشارة ما دل على معين بالإشارة، نحو: هذا، هذه، ذلك، هؤلاءِ.",
+          "explanationId": "Isim isyarah adalah kata yang menunjukkan sesuatu tertentu dengan isyarat, seperti هذا, هذه, ذلك.",
+          "choices": [
+            { "label": "A", "textAr": "ما دل على معين بالإشارة", "descriptionId": "Menunjuk sesuatu tertentu", "isCorrect": true },
+            { "label": "B", "textAr": "ما دل على حدث وزمان", "descriptionId": "Itu fi'l", "isCorrect": false },
+            { "label": "C", "textAr": "ما لا يتم إلا بصلة", "descriptionId": "Itu isim maushul", "isCorrect": false },
+            { "label": "D", "textAr": "ما يجزم فعلين", "descriptionId": "Itu isim syarat", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي اسم موصول؟",
+          "promptId": "Manakah yang termasuk isim maushul?",
+          "hint": "Ia butuh silah (kalimat setelahnya).",
+          "explanationAr": "الذي اسم موصول مبني، ولا يتم معناه إلا بصلة، نحو: جاءَ الذي نجحَ.",
+          "explanationId": "الذي adalah isim maushul mabni yang butuh silah, seperti جاءَ الذي نجحَ.",
+          "choices": [
+            { "label": "A", "textAr": "هذا", "descriptionId": "Isim isyarah", "isCorrect": false },
+            { "label": "B", "textAr": "الذي", "descriptionId": "Isim maushul", "isCorrect": true },
+            { "label": "C", "textAr": "أين", "descriptionId": "Isim istifham/zharaf", "isCorrect": false },
+            { "label": "D", "textAr": "أنا", "descriptionId": "Dhamir", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما وظيفة اسم الشرط؟",
+          "promptId": "Apa fungsi isim syarat?",
+          "hint": "Ia sering menjazmkan dua fi'l.",
+          "explanationAr": "اسم الشرط يجزم فعلين: فعل الشرط وجواب الشرط، نحو: مَن يدرسْ ينجحْ.",
+          "explanationId": "Isim syarat menjazmkan dua fi'l: fi'l syarat dan jawab syarat, seperti مَن يدرسْ ينجحْ.",
+          "choices": [
+            { "label": "A", "textAr": "يجزم فعلين", "descriptionId": "Fi'l syarat dan jawab", "isCorrect": true },
+            { "label": "B", "textAr": "ينصب مفعولين", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "C", "textAr": "يرفع المبتدأ والخبر", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "يجر الاسم فقط", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي اسم استفهام؟",
+          "promptId": "Manakah yang termasuk isim istifham?",
+          "hint": "Digunakan untuk bertanya.",
+          "explanationAr": "مَن من أسماء الاستفهام، نحو: مَن أنتَ؟ وكذلك ما، وأين، وكيف.",
+          "explanationId": "مَن termasuk isim istifham, seperti مَن أنتَ? Begitu juga ما, أين, كيف.",
+          "choices": [
+            { "label": "A", "textAr": "الذي", "descriptionId": "Isim maushul", "isCorrect": false },
+            { "label": "B", "textAr": "هذا", "descriptionId": "Isim isyarah", "isCorrect": false },
+            { "label": "C", "textAr": "مَن (للسؤال)", "descriptionId": "Isim istifham", "isCorrect": true },
+            { "label": "D", "textAr": "هو", "descriptionId": "Dhamir", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "الفعل؛ أقسامه وعلاماته وإعرابه",
+      "content": [
+        "الفعل كلمة تدل على معنى في نفسها مقترن بزمان، وهو ثلاثة أقسام: ماضٍ، ومضارع، وأمر.",
+        "الماضي: ما دل على حدث مضى وانقضى، نحو: ذهبَ، جلسَ. وعلامته قبول تاء التأنيث الساكنة، نحو: ذهبتْ.",
+        "المضارع: ما دل على حدث في الحال أو الاستقبال، ويبدأ بأحد حروف «أنيت»، نحو: يذهبُ، أكتبُ.",
+        "الأمر: ما دل على طلب حدث في المستقبل، نحو: اكتبْ، اجلسْ. وعلامته قبول ياء المخاطبة، نحو: اكتبي.",
+        "الماضي مبني دائمًا، والأمر مبني دائمًا، والمضارع معرب ما لم تتصل به نون النسوة أو نون التوكيد."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما أقسام الفعل؟",
+          "promptId": "Apa saja pembagian fi'l?",
+          "hint": "Madhi, mudhari', amr.",
+          "explanationAr": "الفعل ثلاثة أقسام: ماضٍ، ومضارع، وأمر.",
+          "explanationId": "Fi'l terbagi tiga: madhi, mudhari', dan amr.",
+          "choices": [
+            { "label": "A", "textAr": "ماضٍ ومضارع وأمر", "descriptionId": "Tiga bagian", "isCorrect": true },
+            { "label": "B", "textAr": "اسم وفعل وحرف", "descriptionId": "Itu pembagian kalimah", "isCorrect": false },
+            { "label": "C", "textAr": "مرفوع ومنصوب ومجرور", "descriptionId": "Itu i'rab", "isCorrect": false },
+            { "label": "D", "textAr": "معرب ومبني", "descriptionId": "Itu pembagian dari sisi bina'", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما علامة الفعل الماضي؟",
+          "promptId": "Apa tanda fi'l madhi?",
+          "hint": "Bisa menerima ta' ta'nits sakinah.",
+          "explanationAr": "من علامات الفعل الماضي قبوله تاء التأنيث الساكنة، نحو: ذهبتْ هندٌ.",
+          "explanationId": "Tanda fi'l madhi adalah bisa menerima ta' ta'nits sakinah, seperti ذهبتْ.",
+          "choices": [
+            { "label": "A", "textAr": "قبول تاء التأنيث الساكنة", "descriptionId": "Seperti ذهبتْ", "isCorrect": true },
+            { "label": "B", "textAr": "قبول السين وسوف", "descriptionId": "Itu fi'l mudhari'", "isCorrect": false },
+            { "label": "C", "textAr": "قبول ياء المخاطبة مع دلالته على الطلب", "descriptionId": "Itu fi'l amr", "isCorrect": false },
+            { "label": "D", "textAr": "قبول أل التعريف", "descriptionId": "Itu isim", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما علامة فعل الأمر؟",
+          "promptId": "Apa tanda fi'l amr?",
+          "hint": "Bisa menerima ya' mukhatabah dan menunjukkan perintah.",
+          "explanationAr": "علامة فعل الأمر قبوله ياء المخاطبة مع دلالته على الطلب، نحو: اكتبي.",
+          "explanationId": "Tanda fi'l amr adalah menerima ya' mukhatabah dan menunjukkan permintaan, seperti اكتبي.",
+          "choices": [
+            { "label": "A", "textAr": "قبول ياء المخاطبة ودلالته على الطلب", "descriptionId": "Seperti اكتبي", "isCorrect": true },
+            { "label": "B", "textAr": "قبول تاء التأنيث الساكنة", "descriptionId": "Itu madhi", "isCorrect": false },
+            { "label": "C", "textAr": "قبول لم", "descriptionId": "Itu mudhari'", "isCorrect": false },
+            { "label": "D", "textAr": "قبول التنوين", "descriptionId": "Itu isim", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما حكم إعراب الفعل المضارع؟",
+          "promptId": "Bagaimana hukum i'rab fi'l mudhari'?",
+          "hint": "Ia mu'rab selama tidak bersambung dengan nun niswah/nun taukid.",
+          "explanationAr": "الفعل المضارع معرب ما لم تتصل به نون النسوة أو نون التوكيد المباشرة.",
+          "explanationId": "Fi'l mudhari' mu'rab selama tidak bersambung dengan nun niswah atau nun taukid langsung.",
+          "choices": [
+            { "label": "A", "textAr": "معرب ما لم تتصل به نون النسوة أو نون التوكيد", "descriptionId": "Mu'rab dengan syarat", "isCorrect": true },
+            { "label": "B", "textAr": "مبني دائمًا", "descriptionId": "Madhi/amr yang mabni selalu", "isCorrect": false },
+            { "label": "C", "textAr": "مجرور دائمًا", "descriptionId": "Fi'l tidak majrur", "isCorrect": false },
+            { "label": "D", "textAr": "لا إعراب له", "descriptionId": "Ada i'rabnya", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما الحروف التي يبدأ بها الفعل المضارع؟",
+          "promptId": "Huruf apa yang mengawali fi'l mudhari'?",
+          "hint": "Disingkat أنيت.",
+          "explanationAr": "يبدأ الفعل المضارع بأحد حروف «أنيت»: الهمزة، النون، الياء، التاء.",
+          "explanationId": "Fi'l mudhari' diawali salah satu huruf أنيت: hamzah, nun, ya, ta.",
+          "choices": [
+            { "label": "A", "textAr": "أنيت (الهمزة، النون، الياء، التاء)", "descriptionId": "Empat huruf mudhara'ah", "isCorrect": true },
+            { "label": "B", "textAr": "حروف الجر", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "C", "textAr": "حروف العطف", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "أل التعريف", "descriptionId": "Itu untuk isim", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "الحرف وما يتعلق به",
+      "content": [
+        "الحرف: كلمة لا يظهر معناها كاملًا إلا مع غيرها، ولا يقبل علامات الاسم ولا علامات الفعل.",
+        "والحروف مبنية كلها، ولا محل لها من الإعراب في الغالب.",
+        "تنقسم الحروف باعتبار العمل إلى: حروف عاملة، وحروف غير عاملة.",
+        "فمن الحروف العاملة: حروف الجر، وحروف النصب، وحروف الجزم، وحروف تنصب الاسم وترفع الخبر (إن وأخواتها).",
+        "ومن الحروف غير العاملة: حروف الاستفهام (هل، الهمزة)، وحروف الجواب (نعم، لا، بلى)، وحروف العطف عند بعضهم من حيث البناء."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما تعريف الحرف؟",
+          "promptId": "Apa definisi huruf?",
+          "hint": "Maknanya baru jelas bersama kata lain.",
+          "explanationAr": "الحرف كلمة لا يظهر معناها كاملًا إلا مع غيرها، نحو: في، هل، لم.",
+          "explanationId": "Huruf adalah kata yang maknanya tidak sempurna kecuali bersama kata lain, seperti في, هل, لم.",
+          "choices": [
+            { "label": "A", "textAr": "كلمة لا يظهر معناها كاملًا إلا مع غيرها", "descriptionId": "Makna butuh kata lain", "isCorrect": true },
+            { "label": "B", "textAr": "كلمة تدل على حدث وزمان", "descriptionId": "Itu fi'l", "isCorrect": false },
+            { "label": "C", "textAr": "كلمة تدل على معنى في نفسها غير مقترنة بزمان", "descriptionId": "Itu isim", "isCorrect": false },
+            { "label": "D", "textAr": "كلمة تتغير دائمًا بالعوامل", "descriptionId": "Huruf mabni", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما حكم بناء الحروف؟",
+          "promptId": "Bagaimana hukum bina' huruf?",
+          "hint": "Semua huruf bersifat tetap.",
+          "explanationAr": "الحروف كلها مبنية، ولا تتغير صيغتها باختلاف العوامل.",
+          "explanationId": "Semua huruf mabni dan bentuknya tidak berubah karena amil.",
+          "choices": [
+            { "label": "A", "textAr": "كلها مبنية", "descriptionId": "Semua mabni", "isCorrect": true },
+            { "label": "B", "textAr": "كلها معربة", "descriptionId": "Salah", "isCorrect": false },
+            { "label": "C", "textAr": "بعضها معرب وبعضها مبني", "descriptionId": "Tidak, semuanya mabni", "isCorrect": false },
+            { "label": "D", "textAr": "لا حكم لها", "descriptionId": "Ada hukumnya", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي من الحروف العاملة؟",
+          "promptId": "Manakah yang termasuk huruf 'amilah?",
+          "hint": "Huruf jar memengaruhi i'rab isim.",
+          "explanationAr": "من الحروف العاملة حروف الجر مثل «في»، فهي تجر الاسم بعدها.",
+          "explanationId": "Huruf 'amilah antara lain huruf jar seperti في, yang men-jarr-kan isim setelahnya.",
+          "choices": [
+            { "label": "A", "textAr": "في", "descriptionId": "Huruf jar 'amil", "isCorrect": true },
+            { "label": "B", "textAr": "هل", "descriptionId": "Huruf istifham ghairu 'amil", "isCorrect": false },
+            { "label": "C", "textAr": "نعم", "descriptionId": "Huruf jawab", "isCorrect": false },
+            { "label": "D", "textAr": "قد", "descriptionId": "Huruf tahqiq/taqlil", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "هل يقبل الحرف علامات الاسم؟",
+          "promptId": "Apakah huruf bisa menerima tanda isim?",
+          "hint": "Huruf bukan isim dan bukan fi'l.",
+          "explanationAr": "الحرف لا يقبل علامات الاسم ولا علامات الفعل، وهذا من خصائصه.",
+          "explanationId": "Huruf tidak menerima tanda isim maupun tanda fi'l; ini salah satu cirinya.",
+          "choices": [
+            { "label": "A", "textAr": "لا يقبل علامات الاسم ولا الفعل", "descriptionId": "Tidak menerima keduanya", "isCorrect": true },
+            { "label": "B", "textAr": "يقبل أل التعريف", "descriptionId": "Itu tanda isim", "isCorrect": false },
+            { "label": "C", "textAr": "يقبل تاء التأنيث", "descriptionId": "Itu tanda fi'l", "isCorrect": false },
+            { "label": "D", "textAr": "يقبل التنوين", "descriptionId": "Itu tanda isim", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ مجموعة تمثل حروفًا عاملة تنصب الاسم وترفع الخبر؟",
+          "promptId": "Kelompok mana yang merupakan huruf 'amilah yang menasabkan isim dan me-rafa'-kan khabar?",
+          "hint": "إن وأخواتها.",
+          "explanationAr": "إن وأخواتها حروف عاملة تنصب الاسم وترفع الخبر، نحو: إنَّ اللهَ غفورٌ.",
+          "explanationId": "إن dan saudaranya adalah huruf 'amilah yang menasabkan isim dan me-rafa'-kan khabar, seperti إنَّ اللهَ غفورٌ.",
+          "choices": [
+            { "label": "A", "textAr": "إنّ وأخواتها", "descriptionId": "Nasab isim, rafa' khabar", "isCorrect": true },
+            { "label": "B", "textAr": "كان وأخواتها", "descriptionId": "Itu fi'il, bukan huruf", "isCorrect": false },
+            { "label": "C", "textAr": "حروف الجر", "descriptionId": "Men-jarr-kan isim", "isCorrect": false },
+            { "label": "D", "textAr": "حروف الجزم", "descriptionId": "Men-jazm-kan fi'l", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "أنواع الإعراب وعلاماته",
+      "content": [
+        "الإعراب أربعة أنواع: رفع، ونصب، وخفض، وجزم.",
+        "فللأسماء من ذلك الرفع والنصب والخفض، ولا جزم فيها.",
+        "وللأفعال من ذلك الرفع والنصب والجزم، ولا خفض فيها.",
+        "علامات الرفع الأصلية: الضمة، والواو، والألف، والنون.",
+        "علامات النصب: الفتحة، والألف، والكسرة، والياء، وحذف النون.",
+        "علامات الخفض: الكسرة، والياء، والفتحة. وعلامات الجزم: السكون، والحذف."
+      ],
+      "questions": [
+        {
+          "promptAr": "كم أنواع الإعراب؟",
+          "promptId": "Ada berapa jenis i'rab?",
+          "hint": "Rafa', nasab, khafd, jazm.",
+          "explanationAr": "الإعراب أربعة أنواع: رفع، ونصب، وخفض، وجزم.",
+          "explanationId": "I'rab ada empat: rafa', nasab, khafd, dan jazm.",
+          "choices": [
+            { "label": "A", "textAr": "ثلاثة", "descriptionId": "Kurang", "isCorrect": false },
+            { "label": "B", "textAr": "أربعة", "descriptionId": "Rafa', nasab, khafd, jazm", "isCorrect": true },
+            { "label": "C", "textAr": "خمسة", "descriptionId": "Terlalu banyak", "isCorrect": false },
+            { "label": "D", "textAr": "اثنان", "descriptionId": "Terlalu sedikit", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الإعرابات لا يدخل الأسماء؟",
+          "promptId": "I'rab mana yang tidak masuk ke isim?",
+          "hint": "Jazm khusus untuk fi'l.",
+          "explanationAr": "الأسماء لا يدخلها الجزم، وإنما يدخلها الرفع والنصب والخفض.",
+          "explanationId": "Isim tidak menerima jazm; ia hanya menerima rafa', nasab, dan khafd.",
+          "choices": [
+            { "label": "A", "textAr": "الجزم", "descriptionId": "Jazm khusus fi'l", "isCorrect": true },
+            { "label": "B", "textAr": "الرفع", "descriptionId": "Bisa masuk isim", "isCorrect": false },
+            { "label": "C", "textAr": "النصب", "descriptionId": "Bisa masuk isim", "isCorrect": false },
+            { "label": "D", "textAr": "الخفض", "descriptionId": "Bisa masuk isim", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الإعرابات لا يدخل الأفعال؟",
+          "promptId": "I'rab mana yang tidak masuk ke fi'l?",
+          "hint": "Khafd/jar khusus untuk isim.",
+          "explanationAr": "الأفعال لا يدخلها الخفض، وإنما يدخلها الرفع والنصب والجزم.",
+          "explanationId": "Fi'l tidak menerima khafd; ia hanya menerima rafa', nasab, dan jazm.",
+          "choices": [
+            { "label": "A", "textAr": "الخفض", "descriptionId": "Khafd khusus isim", "isCorrect": true },
+            { "label": "B", "textAr": "الرفع", "descriptionId": "Bisa masuk fi'l", "isCorrect": false },
+            { "label": "C", "textAr": "النصب", "descriptionId": "Bisa masuk fi'l", "isCorrect": false },
+            { "label": "D", "textAr": "الجزم", "descriptionId": "Bisa masuk fi'l", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما علامة الرفع الأصلية؟",
+          "promptId": "Apa tanda asal rafa'?",
+          "hint": "Harakat dhammah.",
+          "explanationAr": "الضمة هي علامة الرفع الأصلية، نحو: جاءَ زيدٌ.",
+          "explanationId": "Dhammah adalah tanda asal rafa', seperti زيدٌ pada جاءَ زيدٌ.",
+          "choices": [
+            { "label": "A", "textAr": "الضمة", "descriptionId": "Tanda asal rafa'", "isCorrect": true },
+            { "label": "B", "textAr": "الفتحة", "descriptionId": "Tanda nasab", "isCorrect": false },
+            { "label": "C", "textAr": "الكسرة", "descriptionId": "Tanda khafd", "isCorrect": false },
+            { "label": "D", "textAr": "السكون", "descriptionId": "Tanda jazm/bina'", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما علامتا الجزم؟",
+          "promptId": "Apa dua tanda jazm?",
+          "hint": "Sukun dan hadzf.",
+          "explanationAr": "علامتا الجزم: السكون، والحذف (حذف حرف العلة أو النون).",
+          "explanationId": "Dua tanda jazm adalah sukun dan hadzf (menghapus huruf 'illat atau nun).",
+          "choices": [
+            { "label": "A", "textAr": "السكون والحذف", "descriptionId": "Dua tanda jazm", "isCorrect": true },
+            { "label": "B", "textAr": "الضمة والفتحة", "descriptionId": "Bukan tanda jazm", "isCorrect": false },
+            { "label": "C", "textAr": "الكسرة والياء", "descriptionId": "Tanda khafd", "isCorrect": false },
+            { "label": "D", "textAr": "الألف والواو", "descriptionId": "Tanda rafa'", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "النكرة والمعرفة",
+      "content": [
+        "الاسم قسمان: نكرة، ومعرفة.",
+        "النكرة: ما دل على شيء غير معين، نحو: رجلٌ، كتابٌ.",
+        "والمعرفة: ما دل على شيء معين، وهي ستة أنواع: الضمير، والعلم، واسم الإشارة، والاسم الموصول، والمعرف بـ«أل»، والمضاف إلى واحد منها.",
+        "نحو: أنا (ضمير)، زيدٌ (علم)، هذا (إشارة)، الذي (موصول)، الكتابُ (بأل)، كتابُ زيدٍ (مضاف).",
+        "والمعرف بـ«أل» إذا دخلت عليه «أل» زال تنوينه، نحو: رجلٌ ← الرجلُ."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما النكرة؟",
+          "promptId": "Apa itu nakirah?",
+          "hint": "Ia tidak menunjuk pada sesuatu yang tertentu.",
+          "explanationAr": "النكرة ما دل على شيء غير معين، نحو: رجلٌ، وكتابٌ.",
+          "explanationId": "Nakirah adalah kata yang menunjukkan sesuatu yang tidak tertentu, seperti رجلٌ dan كتابٌ.",
+          "choices": [
+            { "label": "A", "textAr": "ما دل على شيء غير معين", "descriptionId": "Tidak tertentu", "isCorrect": true },
+            { "label": "B", "textAr": "ما دل على شيء معين", "descriptionId": "Itu ma'rifah", "isCorrect": false },
+            { "label": "C", "textAr": "ما دل على حدث وزمان", "descriptionId": "Itu fi'l", "isCorrect": false },
+            { "label": "D", "textAr": "ما لا معنى له وحده", "descriptionId": "Itu huruf", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "كم أنواع المعرفة؟",
+          "promptId": "Ada berapa jenis ma'rifah?",
+          "hint": "Dhamir, 'alam, isyarah, maushul, mu'arraf bi al, mudhaf.",
+          "explanationAr": "المعرفة ستة أنواع: الضمير، والعلم، واسم الإشارة، والاسم الموصول، والمعرف بـأل، والمضاف إلى واحد منها.",
+          "explanationId": "Ma'rifah ada enam: dhamir, 'alam, isim isyarah, isim maushul, mu'arraf bi أل, dan mudhaf pada salah satunya.",
+          "choices": [
+            { "label": "A", "textAr": "أربعة", "descriptionId": "Kurang", "isCorrect": false },
+            { "label": "B", "textAr": "خمسة", "descriptionId": "Kurang satu", "isCorrect": false },
+            { "label": "C", "textAr": "ستة", "descriptionId": "Enam jenis", "isCorrect": true },
+            { "label": "D", "textAr": "سبعة", "descriptionId": "Terlalu banyak", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي معرفة بالعلم؟",
+          "promptId": "Manakah ma'rifah jenis 'alam (nama)?",
+          "hint": "Nama orang tertentu.",
+          "explanationAr": "محمدٌ علم، وهو اسم معين يدل على شخص بعينه.",
+          "explanationId": "محمدٌ adalah 'alam (nama), yaitu isim tertentu yang menunjuk orang tertentu.",
+          "choices": [
+            { "label": "A", "textAr": "رجلٌ", "descriptionId": "Nakirah", "isCorrect": false },
+            { "label": "B", "textAr": "محمدٌ", "descriptionId": "'Alam (nama)", "isCorrect": true },
+            { "label": "C", "textAr": "كتابٌ", "descriptionId": "Nakirah", "isCorrect": false },
+            { "label": "D", "textAr": "طالبٌ", "descriptionId": "Nakirah", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «كتابُ زيدٍ»، ما نوع «كتابُ» من حيث التعريف؟",
+          "promptId": "Pada «كتابُ زيدٍ», apa jenis «كتابُ» dari sisi ta'rif?",
+          "hint": "Ia mudhaf kepada 'alam.",
+          "explanationAr": "كتابُ معرفة لأنه مضاف إلى علم (زيدٍ)، والمضاف إلى معرفة يكون معرفة.",
+          "explanationId": "كتابُ adalah ma'rifah karena mudhaf pada 'alam (زيدٍ); mudhaf kepada ma'rifah menjadi ma'rifah.",
+          "choices": [
+            { "label": "A", "textAr": "معرفة بالإضافة", "descriptionId": "Mudhaf pada ma'rifah", "isCorrect": true },
+            { "label": "B", "textAr": "نكرة", "descriptionId": "Bukan nakirah karena di-idhafahkan", "isCorrect": false },
+            { "label": "C", "textAr": "معرفة بـأل", "descriptionId": "Tidak ada أل", "isCorrect": false },
+            { "label": "D", "textAr": "ضمير", "descriptionId": "Bukan dhamir", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ماذا يحدث عند دخول «أل» على النكرة؟",
+          "promptId": "Apa yang terjadi saat «أل» masuk ke nakirah?",
+          "hint": "Lihat رجلٌ → الرجلُ.",
+          "explanationAr": "عند دخول أل على النكرة تتعرف وتزول التنوين، نحو: رجلٌ ← الرجلُ.",
+          "explanationId": "Saat أل masuk ke nakirah, ia menjadi ma'rifah dan tanwinnya hilang, seperti رجلٌ menjadi الرجلُ.",
+          "choices": [
+            { "label": "A", "textAr": "تصير معرفة ويزول التنوين", "descriptionId": "Menjadi ma'rifah, tanwin hilang", "isCorrect": true },
+            { "label": "B", "textAr": "تبقى نكرة", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "C", "textAr": "تصير فعلاً", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "D", "textAr": "يصبح منصوبًا دائمًا", "descriptionId": "Tidak terkait i'rab", "isCorrect": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

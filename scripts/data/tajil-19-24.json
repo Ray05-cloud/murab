@@ -1,0 +1,467 @@
+{
+  "book": "tajil-an-nada",
+  "chapters": [
+    {
+      "chapterTitle": "الاستثناء",
+      "content": [
+        "الاستثناء إخراج ما بعد «إلا» أو إحدى أخواتها من حكم ما قبلها.",
+        "أدوات الاستثناء: إلا، وغير، وسوى، وسوى، وسواء، وخلا، وعدا، وحاشا.",
+        "المستثنى بإلا له ثلاثة أحكام: وجوب النصب إذا كان الكلام تامًا موجبًا؛ وجوب النصب أو جواز الاتباع إذا كان تامًا منفيًا؛ والإعراب حسب العوامل إذا كان منفيًا ناقصًا (مفرغًا).",
+        "نحو: قامَ القومُ إلا زيدًا (تام موجب)؛ ما قامَ القومُ إلا زيدًا/زيدٌ (تام منفي)؛ ما قامَ إلا زيدٌ (مفرغ).",
+        "المستثنى بغير وسوى يكون مجرورًا دائمًا بالإضافة، وتعرب غير وسوى إعراب المستثنى بإلا."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما الاستثناء؟",
+          "promptId": "Apa itu istitsna?",
+          "hint": "Mengeluarkan sesuatu dari hukum umum.",
+          "explanationAr": "الاستثناء إخراج ما بعد أداة الاستثناء من حكم ما قبلها.",
+          "explanationId": "Istitsna adalah mengeluarkan apa yang setelah adat istitsna dari hukum sebelumnya.",
+          "choices": [
+            { "label": "A", "textAr": "إخراج ما بعد الأداة من حكم ما قبلها", "descriptionId": "Pengecualian", "isCorrect": true },
+            { "label": "B", "textAr": "تأكيد الحكم على الجميع", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "C", "textAr": "بيان هيئة الفاعل", "descriptionId": "Hal", "isCorrect": false },
+            { "label": "D", "textAr": "ربط جملتين", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «قامَ القومُ إلا زيدًا»، ما حكم «زيدًا»؟",
+          "promptId": "Pada «قامَ القومُ إلا زيدًا», apa hukum «زيدًا»?",
+          "hint": "Tamm mujab.",
+          "explanationAr": "زيدًا مستثنى منصوب وجوبًا لأن الكلام تام موجب.",
+          "explanationId": "زيدًا mustatsna wajib mansub karena kalam tamm mujab.",
+          "choices": [
+            { "label": "A", "textAr": "واجب النصب", "descriptionId": "Tamm mujab", "isCorrect": true },
+            { "label": "B", "textAr": "جائز النصب أو الاتباع", "descriptionId": "Itu tamm manfi", "isCorrect": false },
+            { "label": "C", "textAr": "يعرب حسب موقعه", "descriptionId": "Itu mufarragh", "isCorrect": false },
+            { "label": "D", "textAr": "مجرور دائمًا", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما حكم المستثنى في الاستثناء المفرغ؟",
+          "promptId": "Bagaimana hukum mustatsna pada istitsna mufarragh?",
+          "hint": "Tidak ada mustatsna minhu, kalimat manfi/nafi.",
+          "explanationAr": "في الاستثناء المفرغ يُعرب المستثنى بحسب موقعه من الجملة كأن «إلا» غير موجودة.",
+          "explanationId": "Pada istitsna mufarragh, mustatsna di-i'rab sesuai posisinya seolah إلا tidak ada.",
+          "choices": [
+            { "label": "A", "textAr": "يعرب بحسب العوامل", "descriptionId": "Sesuai posisi", "isCorrect": true },
+            { "label": "B", "textAr": "منصوب دائمًا", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "C", "textAr": "مجرور دائمًا", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "D", "textAr": "مبني دائمًا", "descriptionId": "Tidak", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما إعراب المستثنى بـ«غير» و«سوى»؟",
+          "promptId": "Apa i'rab mustatsna dengan «غير» dan «سوى»?",
+          "hint": "Majrur sebagai mudhaf ilaih.",
+          "explanationAr": "المستثنى بغير وسوى مجرور دائمًا بالإضافة، وتعرب غير وسوى إعراب المستثنى بإلا.",
+          "explanationId": "Mustatsna dengan غير/sوى selalu majrur karena idhafah; غير/sوى sendiri di-i'rab seperti mustatsna dengan إلا.",
+          "choices": [
+            { "label": "A", "textAr": "مجرور دائمًا بالإضافة", "descriptionId": "Majrur idhafah", "isCorrect": true },
+            { "label": "B", "textAr": "منصوب دائمًا", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "C", "textAr": "مرفوع دائمًا", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "D", "textAr": "يتبع المستثنى منه", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي أداة استثناء؟",
+          "promptId": "Manakah adat istitsna?",
+          "hint": "Salah satunya خلا/عدا/حاشا.",
+          "explanationAr": "من أدوات الاستثناء: إلا، وغير، وسوى، وخلا، وعدا، وحاشا.",
+          "explanationId": "Adat istitsna antara lain إلا, غير, سوى, خلا, عدا, حاشا.",
+          "choices": [
+            { "label": "A", "textAr": "خلا", "descriptionId": "Adat istitsna", "isCorrect": true },
+            { "label": "B", "textAr": "إلى", "descriptionId": "Huruf jar", "isCorrect": false },
+            { "label": "C", "textAr": "هل", "descriptionId": "Huruf istifham", "isCorrect": false },
+            { "label": "D", "textAr": "لم", "descriptionId": "Huruf jazm", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "مخفوضات الأسماء",
+      "content": [
+        "المخفوضات ثلاثة أقسام: مخفوض بالحرف، ومخفوض بالإضافة، وتابع للمخفوض.",
+        "المخفوض بالحرف هو ما دخله حرف من حروف الجر، نحو: مررتُ بزيدٍ.",
+        "المخفوض بالإضافة نحو: غلامُ زيدٍ، فـ«زيدٍ» مخفوض بالإضافة.",
+        "والتابع للمخفوض يخفض تبعًا لمتبوعه، سواء كان نعتًا أو عطفًا أو توكيدًا أو بدلًا.",
+        "حروف الجر: من، إلى، عن، على، في، رب، الباء، الكاف، اللام، وحروف القسم: الواو، الباء، التاء، ومذ، ومنذ."
+      ],
+      "questions": [
+        {
+          "promptAr": "كم أقسام المخفوضات؟",
+          "promptId": "Ada berapa bagian makhfudhat?",
+          "hint": "Tiga.",
+          "explanationAr": "المخفوضات ثلاثة: بالحرف، وبالإضافة، وتابع للمخفوض.",
+          "explanationId": "Makhfudhat ada tiga: karena huruf, karena idhafah, dan tabi' pada yang majrur.",
+          "choices": [
+            { "label": "A", "textAr": "ثلاثة", "descriptionId": "Tiga", "isCorrect": true },
+            { "label": "B", "textAr": "اثنان", "descriptionId": "Kurang", "isCorrect": false },
+            { "label": "C", "textAr": "أربعة", "descriptionId": "Lebih", "isCorrect": false },
+            { "label": "D", "textAr": "خمسة", "descriptionId": "Lebih", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «غلامُ زيدٍ»، لماذا خُفض «زيدٍ»؟",
+          "promptId": "Pada «غلامُ زيدٍ», mengapa «زيدٍ» majrur?",
+          "hint": "Karena idhafah.",
+          "explanationAr": "زيدٍ مخفوض لأنه مضاف إليه.",
+          "explanationId": "زيدٍ majrur karena ia mudhaf ilaih.",
+          "choices": [
+            { "label": "A", "textAr": "لأنه مضاف إليه", "descriptionId": "Mudhaf ilaih", "isCorrect": true },
+            { "label": "B", "textAr": "لأنه فاعل", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "C", "textAr": "لأنه مفعول به", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "لأنه مبتدأ", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي من حروف الجر؟",
+          "promptId": "Manakah huruf jar?",
+          "hint": "من، إلى، عن...",
+          "explanationAr": "من حروف الجر: من، إلى، عن، على، في، رب، الباء، الكاف، اللام.",
+          "explanationId": "Huruf jar antara lain من, إلى, عن, على, في, رب, الباء, الكاف, اللام.",
+          "choices": [
+            { "label": "A", "textAr": "من", "descriptionId": "Huruf jar", "isCorrect": true },
+            { "label": "B", "textAr": "لن", "descriptionId": "Huruf nasab", "isCorrect": false },
+            { "label": "C", "textAr": "لم", "descriptionId": "Huruf jazm", "isCorrect": false },
+            { "label": "D", "textAr": "لا الناهية", "descriptionId": "Huruf jazm", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما إعراب النعت التابع لاسم مخفوض؟",
+          "promptId": "Apa i'rab na'at yang mengikuti isim makhfudh?",
+          "hint": "Tabi' mengikuti matbu'.",
+          "explanationAr": "النعت التابع للمخفوض يُخفض تبعًا لمتبوعه، نحو: مررتُ بزيدٍ الكريمِ.",
+          "explanationId": "Na'at yang mengikuti makhfudh juga majrur mengikuti matbu'-nya, seperti بزيدٍ الكريمِ.",
+          "choices": [
+            { "label": "A", "textAr": "مخفوض", "descriptionId": "Mengikuti matbu'", "isCorrect": true },
+            { "label": "B", "textAr": "منصوب", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "C", "textAr": "مرفوع", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "D", "textAr": "مجزوم", "descriptionId": "Tidak", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما العلامة الأصلية للخفض؟",
+          "promptId": "Apa tanda asal khafd?",
+          "hint": "Kasrah.",
+          "explanationAr": "العلامة الأصلية للخفض هي الكسرة.",
+          "explanationId": "Tanda asal khafd adalah kasrah.",
+          "choices": [
+            { "label": "A", "textAr": "الكسرة", "descriptionId": "Tanda asal khafd", "isCorrect": true },
+            { "label": "B", "textAr": "الفتحة", "descriptionId": "Nasab", "isCorrect": false },
+            { "label": "C", "textAr": "الضمة", "descriptionId": "Rafa'", "isCorrect": false },
+            { "label": "D", "textAr": "الياء", "descriptionId": "Naib kasrah pada sebagian bentuk", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "اسم الفاعل",
+      "content": [
+        "اسم الفاعل: اسم مشتق من الفعل المبني للمعلوم للدلالة على من قام بالفعل أو اتصف به.",
+        "يُصاغ من الثلاثي على وزن «فاعل»، نحو: كتبَ ← كاتب، ضربَ ← ضارب.",
+        "ويُصاغ من غير الثلاثي على وزن مضارعه بإبدال حرف المضارعة ميمًا مضمومة وكسر ما قبل الآخر، نحو: مُجتهد، مُستخرج.",
+        "يعمل اسم الفاعل عمل فعله: يرفع فاعلًا وينصب مفعولًا به، إذا كان مقترنًا بأل أو مجردًا منها وكان للحال أو الاستقبال واعتمد على نفي أو استفهام أو مخبر عنه أو موصوف.",
+        "نحو: جاءَ الطالبُ الكاتبُ الدرسَ."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما اسم الفاعل؟",
+          "promptId": "Apa itu isim fa'il?",
+          "hint": "Isim musytaq yang menunjukkan pelaku.",
+          "explanationAr": "اسم الفاعل اسم مشتق يدل على من قام بالفعل أو اتصف به.",
+          "explanationId": "Isim fa'il adalah isim musytaq yang menunjukkan pelaku atau yang bersifat dengan perbuatan itu.",
+          "choices": [
+            { "label": "A", "textAr": "اسم مشتق يدل على من قام بالفعل", "descriptionId": "Penunjuk pelaku", "isCorrect": true },
+            { "label": "B", "textAr": "اسم مشتق يدل على من وقع عليه الفعل", "descriptionId": "Itu isim maf'ul", "isCorrect": false },
+            { "label": "C", "textAr": "اسم يدل على زمان الفعل", "descriptionId": "Itu isim zaman", "isCorrect": false },
+            { "label": "D", "textAr": "اسم يدل على مكان الفعل", "descriptionId": "Itu isim makan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "على أي وزن يُصاغ اسم الفاعل من الثلاثي؟",
+          "promptId": "Pada wazan apa isim fa'il dari fi'l tsulatsi dibentuk?",
+          "hint": "فاعل.",
+          "explanationAr": "يُصاغ اسم الفاعل من الثلاثي على وزن «فاعل»، نحو: كتبَ ← كاتب.",
+          "explanationId": "Isim fa'il dari tsulatsi diwazan-kan pada «فاعل», seperti كتبَ menjadi كاتب.",
+          "choices": [
+            { "label": "A", "textAr": "فاعل", "descriptionId": "Wazan tsulatsi", "isCorrect": true },
+            { "label": "B", "textAr": "مفعول", "descriptionId": "Itu isim maf'ul", "isCorrect": false },
+            { "label": "C", "textAr": "مُفعِل", "descriptionId": "Bukan wazan tsulatsi dasar", "isCorrect": false },
+            { "label": "D", "textAr": "فَعِل", "descriptionId": "Bukan isim fa'il", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما عمل اسم الفاعل؟",
+          "promptId": "Apa amal isim fa'il?",
+          "hint": "Sama seperti fi'il-nya.",
+          "explanationAr": "يعمل اسم الفاعل عمل فعله: يرفع فاعلًا وينصب مفعولًا به بشروط.",
+          "explanationId": "Isim fa'il beramal seperti fi'il-nya: me-rafa'-kan fa'il dan me-nasab-kan maf'ul bih dengan syarat tertentu.",
+          "choices": [
+            { "label": "A", "textAr": "يرفع فاعلًا وينصب مفعولًا به", "descriptionId": "Seperti fi'il", "isCorrect": true },
+            { "label": "B", "textAr": "يجر الاسم فقط", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "C", "textAr": "يجزم الفعل المضارع", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "لا يعمل شيئًا", "descriptionId": "Bisa beramal", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما اسم الفاعل من «اجتهدَ»؟",
+          "promptId": "Apa isim fa'il dari «اجتهدَ»?",
+          "hint": "Bukan tsulatsi: mim dhummah, kasrah sebelum akhir.",
+          "explanationAr": "اجتهدَ فعل غير ثلاثي، فاسم فاعله «مُجتهِد» على وزن مضارعه بإبدال حرف المضارعة ميمًا مضمومة وكسر ما قبل الآخر.",
+          "explanationId": "اجتهدَ bukan tsulatsi, isim fa'il-nya «مُجتهِد» dengan mim dhammah dan kasrah sebelum akhir.",
+          "choices": [
+            { "label": "A", "textAr": "مُجتهِد", "descriptionId": "Isim fa'il ghair tsulatsi", "isCorrect": true },
+            { "label": "B", "textAr": "جاهِد", "descriptionId": "Bukan dari akar ini", "isCorrect": false },
+            { "label": "C", "textAr": "مُجتهَد", "descriptionId": "Itu seperti isim maf'ul", "isCorrect": false },
+            { "label": "D", "textAr": "اجتهاد", "descriptionId": "Itu mashdar", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "متى يعمل اسم الفاعل عمل فعله؟",
+          "promptId": "Kapan isim fa'il beramal seperti fi'il-nya?",
+          "hint": "Jika ada أل, atau jika mujarra dan menunjukkan haal/istiqbal serta bersandar.",
+          "explanationAr": "يعمل إذا كان بأل، أو مجردًا منها للحال أو الاستقبال معتمدًا على نفي أو استفهام أو مخبر عنه أو موصوف.",
+          "explanationId": "Beramal jika ber-al, atau tanpa al untuk haal/istiqbal dan bersandar pada nafi, istifham, mukhbar 'anhu, atau maushuf.",
+          "choices": [
+            { "label": "A", "textAr": "إذا كان بأل أو مجردًا بشروط الاعتماد والزمن", "descriptionId": "Dengan syarat", "isCorrect": true },
+            { "label": "B", "textAr": "يعمل دائمًا بلا شرط", "descriptionId": "Ada syarat", "isCorrect": false },
+            { "label": "C", "textAr": "لا يعمل أبدًا", "descriptionId": "Bisa beramal", "isCorrect": false },
+            { "label": "D", "textAr": "يعمل فقط إذا كان ماضيًا", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "الصفة المشبهة باسم الفاعل",
+      "content": [
+        "الصفة المشبهة اسم مشتق من الفعل اللازم للدلالة على من قام به الفعل على معنى الثبوت.",
+        "تُصاغ من الثلاثي على أوزان سماعية، مثل: كريم، شريف، حسن، صعب، عطشان، أحمر.",
+        "تختلف عن اسم الفاعل في أنها تدل على الثبوت لا على الحدوث والتجدد.",
+        "وتعمل عمل اسم الفاعل، فترفع فاعلًا، نحو: زيدٌ حسنٌ وجهُهُ.",
+        "ويجوز في معمولها الرفع على الفاعلية، والنصب على التشبيه بالمفعول به أو على التمييز، والجر على الإضافة."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما الصفة المشبهة؟",
+          "promptId": "Apa itu sifat musyabbahah?",
+          "hint": "Menunjukkan makna tetap/tsubut.",
+          "explanationAr": "الصفة المشبهة اسم مشتق من الفعل اللازم للدلالة على معنى الثبوت.",
+          "explanationId": "Sifat musyabbahah adalah isim musytaq dari fi'l lazim yang menunjukkan makna tetap (tsubut).",
+          "choices": [
+            { "label": "A", "textAr": "اسم مشتق يدل على معنى الثبوت", "descriptionId": "Makna tetap", "isCorrect": true },
+            { "label": "B", "textAr": "اسم مشتق يدل على الحدوث والتجدد", "descriptionId": "Itu isim fa'il", "isCorrect": false },
+            { "label": "C", "textAr": "اسم يدل على من وقع عليه الفعل", "descriptionId": "Itu isim maf'ul", "isCorrect": false },
+            { "label": "D", "textAr": "مصدر الفعل", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما الفرق بين الصفة المشبهة واسم الفاعل؟",
+          "promptId": "Apa beda sifat musyabbahah dan isim fa'il?",
+          "hint": "Tsubut vs huduts.",
+          "explanationAr": "الصفة المشبهة تدل على الثبوت، واسم الفاعل يدل على الحدوث والتجدد.",
+          "explanationId": "Sifat musyabbahah menunjukkan tsubut (tetap), isim fa'il menunjukkan huduts/tajaddud (terjadi/berulang).",
+          "choices": [
+            { "label": "A", "textAr": "الصفة للثبوت واسم الفاعل للحدوث", "descriptionId": "Tsubut vs huduts", "isCorrect": true },
+            { "label": "B", "textAr": "لا فرق", "descriptionId": "Ada", "isCorrect": false },
+            { "label": "C", "textAr": "الصفة للحدوث واسم الفاعل للثبوت", "descriptionId": "Terbalik", "isCorrect": false },
+            { "label": "D", "textAr": "كلاهما للماضي فقط", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي صفة مشبهة؟",
+          "promptId": "Manakah sifat musyabbahah?",
+          "hint": "Contoh: كريم، حسن.",
+          "explanationAr": "حسن صفة مشبهة تدل على ثبوت الحُسن، مثل: كريم، شريف.",
+          "explanationId": "حسن adalah sifat musyabbahah yang menunjukkan ketetapan sifat baik, seperti كريم dan شريف.",
+          "choices": [
+            { "label": "A", "textAr": "حسن", "descriptionId": "Sifat musyabbahah", "isCorrect": true },
+            { "label": "B", "textAr": "كاتب", "descriptionId": "Isim fa'il", "isCorrect": false },
+            { "label": "C", "textAr": "مكتوب", "descriptionId": "Isim maf'ul", "isCorrect": false },
+            { "label": "D", "textAr": "يكتب", "descriptionId": "Fi'l", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "مما تُصاغ الصفة المشبهة غالبًا؟",
+          "promptId": "Dari fi'l apa sifat musyabbahah umumnya dibentuk?",
+          "hint": "Dari fi'l lazim.",
+          "explanationAr": "تُصاغ الصفة المشبهة من الفعل الثلاثي اللازم على أوزان سماعية.",
+          "explanationId": "Sifat musyabbahah dibentuk dari fi'l tsulatsi lazim dengan wazan-wazan sima'i.",
+          "choices": [
+            { "label": "A", "textAr": "من الفعل الثلاثي اللازم", "descriptionId": "Tsulatsi lazim", "isCorrect": true },
+            { "label": "B", "textAr": "من الفعل المتعدي فقط", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "C", "textAr": "من الاسم الجامد", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "من الحرف", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «زيدٌ حسنٌ وجهُهُ»، ما إعراب «وجهُهُ»؟",
+          "promptId": "Pada «زيدٌ حسنٌ وجهُهُ», apa i'rab «وجهُهُ»?",
+          "hint": "Ma'mul sifat musyabbahah bisa rafa' sebagai fa'il.",
+          "explanationAr": "وجهُهُ فاعل بالصفة المشبهة «حسنٌ» مرفوع بالضمة.",
+          "explanationId": "وجهُهُ adalah fa'il bagi sifat musyabbahah «حسنٌ», marfu' dengan dhammah.",
+          "choices": [
+            { "label": "A", "textAr": "فاعل مرفوع بالصفة المشبهة", "descriptionId": "Fa'il sifat musyabbahah", "isCorrect": true },
+            { "label": "B", "textAr": "مفعول به منصوب", "descriptionId": "Bisa kemungkinan lain, tapi yang jelas fa'il", "isCorrect": false },
+            { "label": "C", "textAr": "مبتدأ", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "خبر كان", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "اسم التفضيل",
+      "content": [
+        "اسم التفضيل: اسم مشتق على وزن «أفعل» للدلالة على أن شيئين اشتركا في صفة وزاد أحدهما على الآخر فيها.",
+        "نحو: زيدٌ أفضلُ من عمرٍو، والعلمُ أنفعُ من المالِ.",
+        "يُصاغ من الفعل الثلاثي المبني للمعلوم التام المتصرف، لا من غيره مباشرة.",
+        "له حالات: مجرد من أل والإضافة فيلزم الإفراد والتذكير ومطابقة «من»؛ مقترن بأل فيطابق موصوفه؛ مضاف إلى نكرة فيلزم الإفراد والتذكير، وإلى معرفة يجوز الوجهان.",
+        "نحو: هندُ أفضلُ من أختِها / هندُ الفضلى / هندُ أفضلُ امرأةٍ."
+      ],
+      "questions": [
+        {
+          "promptAr": "على أي وزن يُصاغ اسم التفضيل؟",
+          "promptId": "Pada wazan apa isim tafdhil dibentuk?",
+          "hint": "أفعل.",
+          "explanationAr": "اسم التفضيل يُصاغ على وزن «أفعل»، نحو: أفضل، أعلم، أحسن.",
+          "explanationId": "Isim tafdhil dibentuk pada wazan «أفعل», seperti أفضل, أعلم, أحسن.",
+          "choices": [
+            { "label": "A", "textAr": "أفعل", "descriptionId": "Wazan tafdhil", "isCorrect": true },
+            { "label": "B", "textAr": "فاعل", "descriptionId": "Isim fa'il", "isCorrect": false },
+            { "label": "C", "textAr": "مفعول", "descriptionId": "Isim maf'ul", "isCorrect": false },
+            { "label": "D", "textAr": "فَعّال", "descriptionId": "Mubalaghah", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما معنى اسم التفضيل؟",
+          "promptId": "Apa makna isim tafdhil?",
+          "hint": "Dua hal berbagi sifat, salah satunya lebih.",
+          "explanationAr": "يدل على مشاركة شيئين في صفة وزيادة أحدهما على الآخر فيها.",
+          "explanationId": "Menunjukkan dua hal berbagi sifat yang sama, dan salah satunya lebih unggul dalam sifat itu.",
+          "choices": [
+            { "label": "A", "textAr": "مشاركة مع زيادة أحدهما", "descriptionId": "Lebih/unggul", "isCorrect": true },
+            { "label": "B", "textAr": "ثبوت الصفة فقط", "descriptionId": "Itu sifat musyabbahah", "isCorrect": false },
+            { "label": "C", "textAr": "حدوث الفعل فقط", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "نفي الصفة", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «زيدٌ أفضلُ من عمرٍو»، ما إعراب «أفضلُ»؟",
+          "promptId": "Pada «زيدٌ أفضلُ من عمرٍو», apa i'rab «أفضلُ»?",
+          "hint": "Ia khabar mubtada.",
+          "explanationAr": "أفضلُ خبر مرفوع بالضمة، وهو اسم تفضيل مجرد من أل والإضافة.",
+          "explanationId": "أفضلُ adalah khabar marfu' dengan dhammah, berupa isim tafdhil yang mujarrad dari al dan idhafah.",
+          "choices": [
+            { "label": "A", "textAr": "خبر مرفوع", "descriptionId": "Khabar mubtada", "isCorrect": true },
+            { "label": "B", "textAr": "حال منصوب", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "C", "textAr": "نعت مرفوع", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "مفعول به", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "إذا كان اسم التفضيل مجردًا من أل والإضافة، فما حكمه؟",
+          "promptId": "Jika isim tafdhil mujarrad dari أل dan idhafah, bagaimana hukumnya?",
+          "hint": "Selalu mufrad mudzakkar dan pakai من.",
+          "explanationAr": "يلزم الإفراد والتذكير وذكر المفضل عليه بـ«من»، نحو: الزيدان أفضلُ من عمرو.",
+          "explanationId": "Wajib mufrad mudzakkar dan menyebut mufadhdhal 'alaih dengan «من», walau mubtada-nya mutsanna/jamak/muannats.",
+          "choices": [
+            { "label": "A", "textAr": "يلزم الإفراد والتذكير", "descriptionId": "Mufrad mudzakkar", "isCorrect": true },
+            { "label": "B", "textAr": "يطابق موصوفه دائمًا", "descriptionId": "Itu kalau pakai أل", "isCorrect": false },
+            { "label": "C", "textAr": "يجب جمعه", "descriptionId": "Tidak", "isCorrect": false },
+            { "label": "D", "textAr": "يجب تأنيثه", "descriptionId": "Tidak", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "مِمَّ يُصاغ اسم التفضيل مباشرة؟",
+          "promptId": "Dari fi'l apa isim tafdhil bisa dibentuk langsung?",
+          "hint": "Tsulatsi, mabni ma'lum, tamm, mutasharrif.",
+          "explanationAr": "يُصاغ مباشرة من الفعل الثلاثي المبني للمعلوم التام المتصرف القابل للتفاوت.",
+          "explanationId": "Dibentuk langsung dari fi'l tsulatsi, mabni ma'lum, tamm, mutasharrif, yang menerima gradasi.",
+          "choices": [
+            { "label": "A", "textAr": "من الثلاثي المبني للمعلوم التام المتصرف", "descriptionId": "Syarat-syaratnya", "isCorrect": true },
+            { "label": "B", "textAr": "من أي فعل بلا شرط", "descriptionId": "Ada syarat", "isCorrect": false },
+            { "label": "C", "textAr": "من الأسماء الجامدة", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "من الحروف", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "الوقف وبعض مسائل الفط",
+      "content": [
+        "الوقف: قطع الصوت عن الكلمة زمنًا، ويكون عادة في آخر الكلمة وآخر الجملة.",
+        "من أنواع الوقف: الوقف بالسكون، والوقف بالروم (إشارة خفيفة للضمة)، والوقف بالإشمام (إشارة بالشفتين بعد السكون)، والوقف بحذف حرف العلة أو التنوين في مواضع معينة.",
+        "التاء المربوطة تُوقف عليها هاءً ساكنة، نحو: مدرسةْ ← عند الوقف «مدرسه».",
+        "والتنوين يُحذف في الوقف، ويوقف على المنصوب المنون بالألف، نحو: رأيتُ زيدًا ← زيدا.",
+        "من مسائل الخط/الضبط: همزة الوصل تثبت ابتداءً وتسقط وصلًا، والهمزة المتوسطة تُكتب على حرف يناسب حركة أقوى الحركتين."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما الوقف في اصطلاح النحو/التلاوة؟",
+          "promptId": "Apa itu waqf dalam istilah nahwu/tilawah?",
+          "hint": "Memutus suara pada akhir kata.",
+          "explanationAr": "الوقف قطع الصوت عن الكلمة زمنًا، ويكون غالبًا في آخر الكلمة والجملة.",
+          "explanationId": "Waqf adalah memutus suara pada kata sejenak, biasanya di akhir kata/kalimat.",
+          "choices": [
+            { "label": "A", "textAr": "قطع الصوت عن الكلمة زمنًا", "descriptionId": "Berhenti pada kata", "isCorrect": true },
+            { "label": "B", "textAr": "مد الصوت دائمًا", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "C", "textAr": "تغيير معنى الكلمة", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "وصل الكلمتين", "descriptionId": "Itu washl", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "كيف يُوقف على التاء المربوطة؟",
+          "promptId": "Bagaimana waqf pada ta' marbutah?",
+          "hint": "Menjadi ha' sukun.",
+          "explanationAr": "تُوقف على التاء المربوطة هاءً ساكنة، نحو: فاطمة ← فاطمه.",
+          "explanationId": "Ta' marbutah di-waqaf-kan menjadi ha' sukun, seperti فاطمة menjadi فاطمه saat waqf.",
+          "choices": [
+            { "label": "A", "textAr": "هاءً ساكنة", "descriptionId": "Menjadi ha' sukun", "isCorrect": true },
+            { "label": "B", "textAr": "تاءً مفتوحة", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "C", "textAr": "نونًا ساكنة", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "لا تتغير", "descriptionId": "Berubah saat waqf", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "كيف يُوقف على المنصوب المنون؟",
+          "promptId": "Bagaimana waqf pada isim mansub munawwan?",
+          "hint": "زيدًا menjadi زيدا.",
+          "explanationAr": "يُوقف على المنصوب المنون بألف بدلًا من التنوين، نحو: رأيتُ زيدًا ← زيدا.",
+          "explanationId": "Isim mansub munawwan di-waqaf-kan dengan alif pengganti tanwin, seperti زيدًا menjadi زيدا.",
+          "choices": [
+            { "label": "A", "textAr": "بإبدال التنوين ألفًا", "descriptionId": "Tanwin jadi alif", "isCorrect": true },
+            { "label": "B", "textAr": "بإبقاء التنوين", "descriptionId": "Tanwin dibuang saat waqf", "isCorrect": false },
+            { "label": "C", "textAr": "بإبداله هاءً", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "D", "textAr": "بكسر آخره", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما حكم همزة الوصل وصلًا؟",
+          "promptId": "Bagaimana hukum hamzah washl saat washl?",
+          "hint": "Disebut saat awal, hilang saat disambung.",
+          "explanationAr": "همزة الوصل تثبت ابتداءً وتسقط وصلًا، نحو: اذهبْ ← واذهبْ.",
+          "explanationId": "Hamzah washl ditulis/diucapkan saat memulai, dan gugur saat disambung dengan kata sebelumnya.",
+          "choices": [
+            { "label": "A", "textAr": "تسقط وصلًا وتثبت ابتداءً", "descriptionId": "Gugur saat washl", "isCorrect": true },
+            { "label": "B", "textAr": "تثبت دائمًا", "descriptionId": "Bukan", "isCorrect": false },
+            { "label": "C", "textAr": "تسقط دائمًا", "descriptionId": "Tetap saat ibtida'", "isCorrect": false },
+            { "label": "D", "textAr": "تتحول واوًا", "descriptionId": "Bukan", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي من أنواع الوقف؟",
+          "promptId": "Manakah jenis waqf?",
+          "hint": "Sukun, rum, isymam.",
+          "explanationAr": "من أنواع الوقف: السكون، والروم، والإشمام.",
+          "explanationId": "Jenis waqf antara lain sukun, rum, dan isymam.",
+          "choices": [
+            { "label": "A", "textAr": "الروم", "descriptionId": "Jenis waqf", "isCorrect": true },
+            { "label": "B", "textAr": "الإدغام", "descriptionId": "Hukum tajwid/idgham, bukan jenis waqf ini", "isCorrect": false },
+            { "label": "C", "textAr": "الإعراب", "descriptionId": "Bukan jenis waqf", "isCorrect": false },
+            { "label": "D", "textAr": "البناء", "descriptionId": "Bukan jenis waqf", "isCorrect": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

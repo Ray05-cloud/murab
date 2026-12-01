@@ -1,0 +1,549 @@
+{
+  "book": "syarah-al-jurumiyyah",
+  "chapters": [
+    {
+      "chapterTitle": "المفعول الذي لم يسم فاعله",
+      "content": [
+        "المفعول الذي لم يسم فاعله هو الاسم المرفوع الذي لم يُذكر معه فاعله، ويسمى أيضًا نائب الفاعل.",
+        "نحو: ضُرِبَ زيدٌ، ويُضرَبُ زيدٌ، وفُتِحَ البابُ، ويُفتَحُ البابُ.",
+        "فإن كان الفعل ماضيًا ضُمّ أوله وكُسر ما قبل آخره، نحو: قُرِئَ الدرسُ.",
+        "وإن كان مضارعًا ضُمّ أوله وفُتح ما قبل آخره، نحو: يُقرَأُ الدرسُ.",
+        "وهو مرفوع كالفاعل، وعلامة رفعه الضمة أو ما ناب عنها.",
+        "ولا يجوز أن يُحذف الفاعل إلا إذا كان معلومًا أو غير مقصود، فينوب عنه المفعول."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما تعريف المفعول الذي لم يسم فاعله؟",
+          "promptId": "Apa definisi maf'ul yang fa'ilnya tidak disebut?",
+          "hint": "Perhatikan: fa'ilnya tidak disebutkan, dan kata itu tetap marfu'.",
+          "explanationAr": "هو الاسم المرفوع الذي لم يُذكر معه فاعله، نحو: ضُرِبَ زيدٌ.",
+          "explanationId": "Yaitu isim marfu' yang fa'ilnya tidak disebutkan bersamanya, seperti zيدٌ pada ضُرِبَ زيدٌ.",
+          "choices": [
+            { "label": "A", "textAr": "الاسم المرفوع الذي لم يُذكر معه فاعله", "descriptionId": "Isim marfu' tanpa fa'il yang disebut", "isCorrect": true },
+            { "label": "B", "textAr": "الاسم المنصوب الذي وقع عليه الفعل", "descriptionId": "Itu maf'ul bih", "isCorrect": false },
+            { "label": "C", "textAr": "الاسم المجرور بحرف الجر", "descriptionId": "Itu majrur", "isCorrect": false },
+            { "label": "D", "textAr": "الفعل المبني للمجهول", "descriptionId": "Itu fi'il, bukan isim", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "كيف يُبنى الفعل الماضي للمجهول؟",
+          "promptId": "Bagaimana fi'l madhi dibentuk menjadi majhul?",
+          "hint": "Huruf pertama diberi dhammah, huruf sebelum akhir diberi kasrah.",
+          "explanationAr": "يُضمّ أوله ويُكسر ما قبل آخره، نحو: قُرِئَ الدرسُ.",
+          "explanationId": "Huruf pertamanya didhammahkan dan huruf sebelum akhir dikasrahkan, seperti قُرِئَ.",
+          "choices": [
+            { "label": "A", "textAr": "يُضمّ أوله ويُفتح ما قبل آخره", "descriptionId": "Ini aturan fi'l mudhari'", "isCorrect": false },
+            { "label": "B", "textAr": "يُضمّ أوله ويُكسر ما قبل آخره", "descriptionId": "Aturan fi'l madhi majhul", "isCorrect": true },
+            { "label": "C", "textAr": "يُكسر أوله ويُضمّ ما قبل آخره", "descriptionId": "Kebalikannya", "isCorrect": false },
+            { "label": "D", "textAr": "يُسكَّن أوله ويُضمّ ما قبل آخره", "descriptionId": "Bukan aturan majhul", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "كيف يُبنى الفعل المضارع للمجهول؟",
+          "promptId": "Bagaimana fi'l mudhari' dibentuk menjadi majhul?",
+          "hint": "Bandingkan: يَقرَأُ menjadi يُقرَأُ.",
+          "explanationAr": "يُضمّ أوله ويُفتح ما قبل آخره، نحو: يُقرَأُ الدرسُ.",
+          "explanationId": "Huruf pertamanya didhammahkan dan huruf sebelum akhir difathahkan, seperti يُقرَأُ.",
+          "choices": [
+            { "label": "A", "textAr": "يُضمّ أوله ويُفتح ما قبل آخره", "descriptionId": "Aturan mudhari' majhul", "isCorrect": true },
+            { "label": "B", "textAr": "يُضمّ أوله ويُكسر ما قبل آخره", "descriptionId": "Ini aturan madhi", "isCorrect": false },
+            { "label": "C", "textAr": "يُفتح أوله ويُضمّ ما قبل آخره", "descriptionId": "Kebalikannya", "isCorrect": false },
+            { "label": "D", "textAr": "لا يتغير أوله أبدًا", "descriptionId": "Salah", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما حكم إعراب نائب الفاعل؟",
+          "promptId": "Bagaimana i'rab naibul fa'il?",
+          "hint": "Nabiul fa'il menempati posisi fa'il.",
+          "explanationAr": "نائب الفاعل مرفوع كالفاعل، وعلامة رفعه الضمة أو ما ناب عنها.",
+          "explanationId": "Naibul fa'il ber-i'rab rafa' seperti fa'il, tandanya dhammah atau penggantinya.",
+          "choices": [
+            { "label": "A", "textAr": "منصوب", "descriptionId": "Nasab salah", "isCorrect": false },
+            { "label": "B", "textAr": "مجرور", "descriptionId": "Khafd salah", "isCorrect": false },
+            { "label": "C", "textAr": "مرفوع", "descriptionId": "Rafa' seperti fa'il", "isCorrect": true },
+            { "label": "D", "textAr": "مجزوم", "descriptionId": "Jazm untuk fi'l", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في جملة «فُتِحَ البابُ»، ما إعراب «البابُ»؟",
+          "promptId": "Pada «فُتِحَ البابُ», apa i'rab «البابُ»?",
+          "hint": "Fa'ilnya tidak disebut; siapa yang menempati posisinya?",
+          "explanationAr": "البابُ نائب فاعل مرفوع بالضمة، لأن الفعل مبني للمجهول.",
+          "explanationId": "البابُ adalah naibul fa'il, marfu' dengan dhammah, karena fi'ilnya majhul.",
+          "choices": [
+            { "label": "A", "textAr": "نائب فاعل مرفوع", "descriptionId": "Pengganti fa'il, marfu'", "isCorrect": true },
+            { "label": "B", "textAr": "مفعول به منصوب", "descriptionId": "Bukan maf'ul bih", "isCorrect": false },
+            { "label": "C", "textAr": "فاعل مرفوع", "descriptionId": "Fa'ilnya tidak disebut", "isCorrect": false },
+            { "label": "D", "textAr": "مبتدأ مرفوع", "descriptionId": "Bukan mubtada", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "المبتدأ والخبر",
+      "content": [
+        "المبتدأ هو الاسم المرفوع العاري عن العوامل اللفظية.",
+        "والخبر هو الاسم المرفوع المسند إلى المبتدأ.",
+        "نحو: زيدٌ قائمٌ، والزيدانِ قائمانِ، والزيدونَ قائمونَ، وهندٌ قائمةٌ.",
+        "والمبتدأ إما اسم ظاهر، نحو: اللهُ ربُّنا، أو ضمير منفصل، نحو: هو قائمٌ، ونحن قادمونَ.",
+        "والخبر ثلاثة أنواع: مفرد، نحو: زيدٌ قائمٌ؛ وجملة، نحو: زيدٌ أبوه قائمٌ؛ وشبه جملة، نحو: زيدٌ في الدارِ.",
+        "وكلا المبتدأ والخبر مرفوعان في الأصل."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما تعريف المبتدأ؟",
+          "promptId": "Apa definisi mubtada?",
+          "hint": "Ia menjadi awal kalimat nominal dan tidak didahului amil lafzi.",
+          "explanationAr": "المبتدأ هو الاسم المرفوع العاري عن العوامل اللفظية، نحو: زيدٌ في قولك: زيدٌ قائمٌ.",
+          "explanationId": "Mubtada adalah isim marfu' yang terbebas dari amil lafzi, seperti زيدٌ pada زيدٌ قائمٌ.",
+          "choices": [
+            { "label": "A", "textAr": "الاسم المرفوع العاري عن العوامل اللفظية", "descriptionId": "Isim marfu' tanpa amil lafzi", "isCorrect": true },
+            { "label": "B", "textAr": "الاسم المنصوب بعد الفعل", "descriptionId": "Itu maf'ul bih", "isCorrect": false },
+            { "label": "C", "textAr": "الاسم المرفوع المسند إليه الكلام", "descriptionId": "Mendekati, tapi definisi mubtada lebih tepat yang pertama", "isCorrect": false },
+            { "label": "D", "textAr": "الفعل الذي يفتتح الجملة", "descriptionId": "Itu fi'l", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما تعريف الخبر؟",
+          "promptId": "Apa definisi khabar?",
+          "hint": "Ia melengkapi makna mubtada.",
+          "explanationAr": "الخبر هو الاسم المرفوع المسند إلى المبتدأ، نحو: قائمٌ في قولك: زيدٌ قائمٌ.",
+          "explanationId": "Khabar adalah isim marfu' yang disandarkan kepada mubtada, seperti قائمٌ pada زيدٌ قائمٌ.",
+          "choices": [
+            { "label": "A", "textAr": "الاسم المرفوع المسند إلى المبتدأ", "descriptionId": "Isim marfu' yang disandarkan ke mubtada", "isCorrect": true },
+            { "label": "B", "textAr": "الاسم المنصوب بعد المبتدأ", "descriptionId": "Khabar asalnya marfu'", "isCorrect": false },
+            { "label": "C", "textAr": "الاسم المجرور بعد المبتدأ", "descriptionId": "Bukan khabar", "isCorrect": false },
+            { "label": "D", "textAr": "الفاعل المرفوع", "descriptionId": "Itu fa'il", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الجمل الآتية خبرها جملة؟",
+          "promptId": "Kalimat manakah yang khabarnya berupa jumlah?",
+          "hint": "Khabar jumlah berisi mubtada dan khabar lagi.",
+          "explanationAr": "زيدٌ أبوه قائمٌ: الخبر جملة اسمية «أبوه قائمٌ». وأما «زيدٌ في الدارِ» فشبه جملة، و«زيدٌ قائمٌ» فمفرد.",
+          "explanationId": "Pada زيدٌ أبوه قائمٌ, khabarnya adalah jumlah ismiyyah أبوه قائمٌ. Adapun زيدٌ في الدارِ khabarnya syibh jumlah, dan زيدٌ قائمٌ khabarnya mufrad.",
+          "choices": [
+            { "label": "A", "textAr": "زيدٌ قائمٌ", "descriptionId": "Khabar mufrad", "isCorrect": false },
+            { "label": "B", "textAr": "زيدٌ في الدارِ", "descriptionId": "Khabar syibh jumlah", "isCorrect": false },
+            { "label": "C", "textAr": "زيدٌ أبوه قائمٌ", "descriptionId": "Khabar jumlah ismiyyah", "isCorrect": true },
+            { "label": "D", "textAr": "قامَ زيدٌ", "descriptionId": "Ini jumlah fi'liyyah tanpa mubtada", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي يكون مبتدأ؟",
+          "promptId": "Manakah yang bisa menjadi mubtada?",
+          "hint": "Mubtada bisa berupa isim zahir atau dhamir munfashil.",
+          "explanationAr": "المبتدأ يكون اسمًا ظاهرًا أو ضميرًا منفصلًا، نحو: هو قائمٌ، ونحن قادمونَ.",
+          "explanationId": "Mubtada bisa berupa isim zahir atau dhamir munfashil, seperti هو pada هو قائمٌ dan نحن pada نحن قادمونَ.",
+          "choices": [
+            { "label": "A", "textAr": "ضمير متصل مثل التاء في ضربتُ", "descriptionId": "Dhamir muttashil tidak jadi mubtada", "isCorrect": false },
+            { "label": "B", "textAr": "ضمير منفصل مثل «هو»", "descriptionId": "Dhamir munfashil bisa mubtada", "isCorrect": true },
+            { "label": "C", "textAr": "حرف جر مثل «في»", "descriptionId": "Huruf tidak jadi mubtada", "isCorrect": false },
+            { "label": "D", "textAr": "فعل ماضٍ مثل «ذهبَ»", "descriptionId": "Fi'l tidak jadi mubtada", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في جملة «الزيدونَ قائمونَ»، لماذا رُفع «قائمونَ» بالواو؟",
+          "promptId": "Pada «الزيدونَ قائمونَ», mengapa «قائمونَ» marfu' dengan waw?",
+          "hint": "Perhatikan bentuk jamaknya: jamak mudzakkar salim.",
+          "explanationAr": "قائمونَ خبر مرفوع، وعلامة رفعه الواو لأنه جمع مذكر سالم.",
+          "explanationId": "قائمونَ adalah khabar marfu', tandanya waw karena bentuknya jamak mudzakkar salim.",
+          "choices": [
+            { "label": "A", "textAr": "لأنه جمع مذكر سالم", "descriptionId": "Jamak mudzakkar salim: rafa' dengan waw", "isCorrect": true },
+            { "label": "B", "textAr": "لأنه جمع مؤنث سالم", "descriptionId": "Jamak muannats salim rafa'-nya dengan dhammah", "isCorrect": false },
+            { "label": "C", "textAr": "لأنه اسم مفرد", "descriptionId": "Kalau mufrad, tandanya dhammah", "isCorrect": false },
+            { "label": "D", "textAr": "لأنه فعل مضارع", "descriptionId": "Ini isim, bukan fi'l", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "العوامل الداخلة على المبتدأ والخبر",
+      "content": [
+        "العوامل الداخلة على المبتدأ والخبر ثلاثة أنواع: كان وأخواتها، وإنّ وأخواتها، وظنَّ وأخواتها.",
+        "فأما كان وأخواتها فإنها ترفع الاسم وتنصب الخبر، نحو: كانَ زيدٌ قائمًا، وأصبحَ زيدٌ قائمًا.",
+        "وهي: كان، وأصبح، وأضحى، وأمسى، وظلَّ، وبات، وصار، وليس، وما زال، وما دام، وما برح، وما فتئ، وما انفكَّ.",
+        "وأما إنّ وأخواتها فإنها تنصب الاسم وترفع الخبر، نحو: إنَّ زيدًا قائمٌ.",
+        "وهي: إنّ، وأنّ، وكأنّ، ولكنّ، وليت، ولعلّ.",
+        "وأما ظنَّ وأخواتها فإنها تنصب المبتدأ والخبر جميعًا، نحو: ظننتُ زيدًا قائمًا."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما عمل «كان» وأخواتها؟",
+          "promptId": "Apa amal كان dan saudara-saudaranya?",
+          "hint": "Bandingkan: زيدٌ قائمٌ menjadi كانَ زيدٌ قائمًا.",
+          "explanationAr": "كان وأخواتها ترفع الاسم وتنصب الخبر، نحو: كانَ زيدٌ قائمًا.",
+          "explanationId": "كان dan saudaranya me-rafa'-kan isim dan me-nasab-kan khabar, seperti كانَ زيدٌ قائمًا.",
+          "choices": [
+            { "label": "A", "textAr": "ترفع الاسم وتنصب الخبر", "descriptionId": "Rafa' isim, nasab khabar", "isCorrect": true },
+            { "label": "B", "textAr": "تنصب الاسم وترفع الخبر", "descriptionId": "Itu amal إنّ", "isCorrect": false },
+            { "label": "C", "textAr": "تنصب الاسم والخبر", "descriptionId": "Itu amal ظنّ", "isCorrect": false },
+            { "label": "D", "textAr": "تجزم الاسم والخبر", "descriptionId": "Jazm tidak masuk ke isim", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما عمل «إنّ» وأخواتها؟",
+          "promptId": "Apa amal إنّ dan saudara-saudaranya?",
+          "hint": "Bandingkan: زيدٌ قائمٌ menjadi إنَّ زيدًا قائمٌ.",
+          "explanationAr": "إنّ وأخواتها تنصب الاسم وترفع الخبر، نحو: إنَّ زيدًا قائمٌ.",
+          "explanationId": "إنّ dan saudaranya me-nasab-kan isim dan me-rafa'-kan khabar, seperti إنَّ زيدًا قائمٌ.",
+          "choices": [
+            { "label": "A", "textAr": "تنصب الاسم وترفع الخبر", "descriptionId": "Nasab isim, rafa' khabar", "isCorrect": true },
+            { "label": "B", "textAr": "ترفع الاسم وتنصب الخبر", "descriptionId": "Itu amal كان", "isCorrect": false },
+            { "label": "C", "textAr": "ترفع الاسم والخبر", "descriptionId": "Tidak mengubah i'rab", "isCorrect": false },
+            { "label": "D", "textAr": "تجزم الاسم والخبر", "descriptionId": "Jazm tidak masuk ke isim", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي ليس من أخوات «كان»؟",
+          "promptId": "Manakah yang bukan termasuk saudara كان?",
+          "hint": "Perhatikan daftar كان: أصبح، أضحى، أمسى، ظلّ، بات، صار، ليس.",
+          "explanationAr": "أخوات كان: أصبح وأضحى وأمسى وظلّ وبات وصار وليس وما زال... وأما «ليت» فهي من أخوات إنّ.",
+          "explanationId": "Saudara كان antara lain أصبح, أضحى, أمسى, ظلّ, بات, صار, ليس. Adapun ليت termasuk saudara إنّ.",
+          "choices": [
+            { "label": "A", "textAr": "أصبح", "descriptionId": "Termasuk saudara كان", "isCorrect": false },
+            { "label": "B", "textAr": "ليس", "descriptionId": "Termasuk saudara كان", "isCorrect": false },
+            { "label": "C", "textAr": "ليت", "descriptionId": "Saudara إنّ, bukan كان", "isCorrect": true },
+            { "label": "D", "textAr": "ظلّ", "descriptionId": "Termasuk saudara كان", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في جملة «ظننتُ زيدًا قائمًا»، ما عمل «ظننتُ»؟",
+          "promptId": "Pada «ظننتُ زيدًا قائمًا», apa amal «ظننتُ»?",
+          "hint": "Kedua isim setelahnya ber-i'rab nasab.",
+          "explanationAr": "ظنّ وأخواتها تنصب المبتدأ والخبر، فـ«زيدًا» مفعول به أول، و«قائمًا» مفعول به ثانٍ.",
+          "explanationId": "ظنّ dan saudaranya me-nasab-kan mubtada dan khabar; زيدًا menjadi maf'ul bih pertama dan قائمًا maf'ul bih kedua.",
+          "choices": [
+            { "label": "A", "textAr": "تنصب المبتدأ والخبر", "descriptionId": "Keduanya mansub", "isCorrect": true },
+            { "label": "B", "textAr": "ترفع المبتدأ وتنصب الخبر", "descriptionId": "Itu amal كان", "isCorrect": false },
+            { "label": "C", "textAr": "تنصب المبتدأ وترفع الخبر", "descriptionId": "Itu amal إنّ", "isCorrect": false },
+            { "label": "D", "textAr": "لا عمل لها", "descriptionId": "Ia beramal", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما سبب تسمية «كان وأخواتها» بالأفعال الناقصة؟",
+          "promptId": "Mengapa كان dan saudaranya disebut fi'l naqish?",
+          "hint": "Apakah كان bisa berdiri sendiri tanpa khabar?",
+          "explanationAr": "سُميت ناقصة لأنها لا تكتفي بالمرفوع وحده، بل تحتاج إلى خبر يتمم المعنى.",
+          "explanationId": "Disebut naqish karena tidak cukup dengan isim marfu' saja, tetapi membutuhkan khabar untuk menyempurnakan makna.",
+          "choices": [
+            { "label": "A", "textAr": "لأنها لا تكتفي بالمرفوع بل تحتاج إلى خبر", "descriptionId": "Butuh khabar penyempurna", "isCorrect": true },
+            { "label": "B", "textAr": "لأنها لا تتصل بالضمائر", "descriptionId": "Justru bisa bersambung dhamir", "isCorrect": false },
+            { "label": "C", "textAr": "لأنها لا تدل على زمن", "descriptionId": "Ia menunjukkan waktu", "isCorrect": false },
+            { "label": "D", "textAr": "لأنها لا تُصرَّف", "descriptionId": "Ia tashrif", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "النعت",
+      "content": [
+        "النعت تابع للمنعوت في رفعه ونصبه وخفضه، وفي تعريفه وتنكيره.",
+        "نحو: جاءَ رجلٌ كريمٌ، ورأيتُ رجلًا كريمًا، ومررتُ برجلٍ كريمٍ.",
+        "ونحو: جاءَ زيدٌ الكريمُ، ورأيتُ زيدًا الكريمَ، ومررتُ بزيدٍ الكريمِ.",
+        "والنعت يكون مفردًا، نحو: رجلٌ كريمٌ؛ وجملة، نحو: رأيتُ رجلًا يضحكُ؛ وشبه جملة، نحو: رأيتُ رجلًا في الدارِ.",
+        "والنعت يتبع المنعوت في أربعة من عشرة: الإعراب، والتعريف والتنكير، والتذكير والتأنيث، والإفراد والتثنية والجمع."
+      ],
+      "questions": [
+        {
+          "promptAr": "في أي شيء يتبع النعت منعوته؟",
+          "promptId": "Dalam hal apa na'at mengikuti man'ut-nya?",
+          "hint": "Ada empat pasangan: i'rab, definisi, jenis, dan bilangan.",
+          "explanationAr": "يتبع النعت منعوته في إعرابه وتعريفه وتنكيره وتذكيره وتأنيثه وإفراده وتثنيته وجمعه.",
+          "explanationId": "Na'at mengikuti man'ut dalam i'rab, definisi/takdir, mudzakkar/muannats, serta mufrad/mutsanna/jamak.",
+          "choices": [
+            { "label": "A", "textAr": "في الإعراب والتعريف والتنكير والتذكير والتأنيث والعدد", "descriptionId": "Empat pasangan sifat", "isCorrect": true },
+            { "label": "B", "textAr": "في الإعراب فقط", "descriptionId": "Kurang lengkap", "isCorrect": false },
+            { "label": "C", "textAr": "في المعنى فقط دون اللفظ", "descriptionId": "Mengikuti juga secara lafaz", "isCorrect": false },
+            { "label": "D", "textAr": "لا يتبعه في شيء", "descriptionId": "Salah", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في جملة «مررتُ برجلٍ كريمٍ»، ما إعراب «كريمٍ»؟",
+          "promptId": "Pada «مررتُ برجلٍ كريمٍ», apa i'rab «كريمٍ»?",
+          "hint": "Man'utnya majrur karena huruf jar.",
+          "explanationAr": "كريمٍ نعت مجرور، وعلامة جره الكسرة، تبع منعوته «رجلٍ» المجرور بالباء.",
+          "explanationId": "كريمٍ adalah na'at majrur dengan tanda kasrah, mengikuti man'utnya رجلٍ yang majrur karena ب.",
+          "choices": [
+            { "label": "A", "textAr": "نعت مجرور بالكسرة", "descriptionId": "Mengikuti man'ut majrur", "isCorrect": true },
+            { "label": "B", "textAr": "نعت منصوب بالفتحة", "descriptionId": "Man'utnya tidak mansub", "isCorrect": false },
+            { "label": "C", "textAr": "خبر مرفوع", "descriptionId": "Bukan khabar", "isCorrect": false },
+            { "label": "D", "textAr": "مفعول به منصوب", "descriptionId": "Bukan maf'ul", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الجمل الآتية نعتها جملة؟",
+          "promptId": "Kalimat manakah yang na'at-nya berupa jumlah?",
+          "hint": "Jumlah sebagai na'at biasanya menjelaskan isim sebelumnya.",
+          "explanationAr": "رأيتُ رجلًا يضحكُ: «يضحكُ» جملة فعلية في محل نصب نعت لـ«رجلًا».",
+          "explanationId": "Pada رأيتُ رجلًا يضحكُ, kata يضحكُ adalah jumlah fi'liyyah yang berposisi nasab sebagai na'at bagi رجلًا.",
+          "choices": [
+            { "label": "A", "textAr": "جاءَ رجلٌ كريمٌ", "descriptionId": "Na'at mufrad", "isCorrect": false },
+            { "label": "B", "textAr": "رأيتُ رجلًا يضحكُ", "descriptionId": "Na'at jumlah fi'liyyah", "isCorrect": true },
+            { "label": "C", "textAr": "مررتُ برجلٍ كريمٍ", "descriptionId": "Na'at mufrad", "isCorrect": false },
+            { "label": "D", "textAr": "زيدٌ قائمٌ", "descriptionId": "Ini mubtada dan khabar", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما تعريف النعت؟",
+          "promptId": "Apa definisi na'at?",
+          "hint": "Ia menyifatkan isim sebelumnya.",
+          "explanationAr": "النعت تابع يدل على صفة في متبوعه، ويتبعه في إعرابه وتعريفه وتنكيره.",
+          "explanationId": "Na'at adalah tabi' yang menunjukkan sifat pada kata yang diikutinya, dan mengikutinya dalam i'rab serta definisi/takdir.",
+          "choices": [
+            { "label": "A", "textAr": "تابع يدل على صفة في متبوعه", "descriptionId": "Tabi' penyifat", "isCorrect": true },
+            { "label": "B", "textAr": "تابع يدل على معنى في غيره", "descriptionId": "Itu definisi huruf", "isCorrect": false },
+            { "label": "C", "textAr": "اسم مرفوع بعد فعل", "descriptionId": "Itu fa'il", "isCorrect": false },
+            { "label": "D", "textAr": "اسم منصوب يبين هيئة الفاعل", "descriptionId": "Itu hal", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «جاءَ زيدٌ الكريمُ»، لماذا جاء «الكريمُ» معرّفًا؟",
+          "promptId": "Pada «جاءَ زيدٌ الكريمُ», mengapa «الكريمُ» ma'rifah?",
+          "hint": "Perhatikan man'utnya: زيدٌ adalah nama (ma'rifah).",
+          "explanationAr": "لأن النعت يتبع المنعوت في تعريفه، و«زيدٌ» علم معرّف، فنعته معرّف أيضًا.",
+          "explanationId": "Karena na'at mengikuti man'ut dalam hal definisi; زيدٌ adalah isim 'alam (ma'rifah), maka na'at-nya juga ma'rifah.",
+          "choices": [
+            { "label": "A", "textAr": "لأن المنعوت علم معرّف فيتبعه النعت", "descriptionId": "Na'at ikut definisi man'ut", "isCorrect": true },
+            { "label": "B", "textAr": "لأن النعت دائمًا معرّف", "descriptionId": "Na'at bisa nakirah", "isCorrect": false },
+            { "label": "C", "textAr": "لأنه فاعل", "descriptionId": "Fa'ilnya زيدٌ", "isCorrect": false },
+            { "label": "D", "textAr": "لأنه مفعول به", "descriptionId": "Bukan maf'ul", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "العطف",
+      "content": [
+        "العطف قسمان: عطف نسق، وعطف بيان.",
+        "فأما عطف النسق فهو التابع الذي يتوسط بينه وبين متبوعه أحد حروف العطف.",
+        "وحروف العطف عشرة: الواو، والفاء، وثمَّ، وأو، وأم، وإمّا، وبل، ولكن، ولا، وحتى.",
+        "نحو: جاءَ زيدٌ وعمرٌو، وجاءَ زيدٌ ثمَّ عمرٌو، وما جاءَ زيدٌ بل عمرٌو.",
+        "وأما عطف البيان فهو التابع الذي يوضح متبوعه، نحو: أقسمَ باللهِ أبو حفصٍ عمرُ.",
+        "والتابع في العطف يتبع المعطوف عليه في إعرابه."
+      ],
+      "questions": [
+        {
+          "promptAr": "كم حروف العطف؟",
+          "promptId": "Ada berapa huruf 'athaf?",
+          "hint": "Al-Ajurrumiyyah menyebut sepuluh.",
+          "explanationAr": "حروف العطف عشرة: الواو، والفاء، وثم، وأو، وأم، وإما، وبل، ولكن، ولا، وحتى.",
+          "explanationId": "Huruf 'athaf ada sepuluh: waw, fa, tsumma, au, am, imma, bal, lakin, la, dan hatta.",
+          "choices": [
+            { "label": "A", "textAr": "سبعة", "descriptionId": "Kurang", "isCorrect": false },
+            { "label": "B", "textAr": "ثمانية", "descriptionId": "Kurang", "isCorrect": false },
+            { "label": "C", "textAr": "تسعة", "descriptionId": "Kurang satu", "isCorrect": false },
+            { "label": "D", "textAr": "عشرة", "descriptionId": "Sepuluh huruf", "isCorrect": true }
+          ]
+        },
+        {
+          "promptAr": "ما تعريف عطف النسق؟",
+          "promptId": "Apa definisi 'athaf nasaq?",
+          "hint": "Ada huruf yang menjadi perantara.",
+          "explanationAr": "هو التابع الذي يتوسط بينه وبين متبوعه أحد حروف العطف.",
+          "explanationId": "Yaitu tabi' yang di antara ia dan yang diikutinya terdapat salah satu huruf 'athaf.",
+          "choices": [
+            { "label": "A", "textAr": "تابع يتوسط بينه وبين متبوعه حرف عطف", "descriptionId": "Dengan perantara huruf 'athaf", "isCorrect": true },
+            { "label": "B", "textAr": "تابع يوضح متبوعه بلا حرف", "descriptionId": "Itu 'athaf bayan", "isCorrect": false },
+            { "label": "C", "textAr": "اسم مرفوع بعد فعل", "descriptionId": "Itu fa'il", "isCorrect": false },
+            { "label": "D", "textAr": "تابع يدل على صفة", "descriptionId": "Itu na'at", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «جاءَ زيدٌ وعمرٌو»، ما إعراب «عمرٌو»؟",
+          "promptId": "Pada «جاءَ زيدٌ وعمرٌو», apa i'rab «عمرٌو»?",
+          "hint": "Ia mengikuti زيدٌ yang marfu'.",
+          "explanationAr": "عمرٌو معطوف على زيدٌ مرفوع، وعلامة رفعه الضمة.",
+          "explanationId": "عمرٌو adalah ma'thuf pada زيدٌ dan marfu', tandanya dhammah.",
+          "choices": [
+            { "label": "A", "textAr": "معطوف مرفوع", "descriptionId": "Mengikuti ma'thuf 'alaih", "isCorrect": true },
+            { "label": "B", "textAr": "معطوف منصوب", "descriptionId": "Ma'thuf 'alaih-nya marfu'", "isCorrect": false },
+            { "label": "C", "textAr": "مبتدأ مرفوع", "descriptionId": "Bukan mubtada", "isCorrect": false },
+            { "label": "D", "textAr": "مفعول به منصوب", "descriptionId": "Bukan maf'ul", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما الفرق بين عطف النسق وعطف البيان؟",
+          "promptId": "Apa beda 'athaf nasaq dan 'athaf bayan?",
+          "hint": "Satu memakai huruf, satu tidak.",
+          "explanationAr": "عطف النسق يتوسط بينه وبين متبوعه حرف عطف، وعطف البيان يوضح متبوعه بلا حرف عطف، نحو: أبو حفصٍ عمرُ.",
+          "explanationId": "'Athaf nasaq disela huruf 'athaf; 'athaf bayan menjelaskan tanpa huruf, seperti أبو حفصٍ عمرُ.",
+          "choices": [
+            { "label": "A", "textAr": "النسق بحرف عطف، والبيان بلا حرف", "descriptionId": "Beda utama", "isCorrect": true },
+            { "label": "B", "textAr": "النسق بلا حرف، والبيان بحرف", "descriptionId": "Kebalikannya", "isCorrect": false },
+            { "label": "C", "textAr": "لا فرق بينهما", "descriptionId": "Ada bedanya", "isCorrect": false },
+            { "label": "D", "textAr": "النسق خاص بالأفعال", "descriptionId": "Tidak tepat", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ حرف من الآتي يفيد الاستدراك؟",
+          "promptId": "Huruf manakah yang menunjukkan istidrak (koreksi)?",
+          "hint": "Contoh: ما جاء زيدٌ لكن عمرٌو.",
+          "explanationAr": "لكن تفيد الاستدراك، نحو: ما جاءَ زيدٌ لكن عمرٌو.",
+          "explanationId": "لكن menunjukkan istidrak, seperti ما جاءَ زيدٌ لكن عمرٌو.",
+          "choices": [
+            { "label": "A", "textAr": "الواو", "descriptionId": "Untuk gabung biasa", "isCorrect": false },
+            { "label": "B", "textAr": "لكن", "descriptionId": "Istidrak", "isCorrect": true },
+            { "label": "C", "textAr": "حتى", "descriptionId": "Untuk batas akhir", "isCorrect": false },
+            { "label": "D", "textAr": "أو", "descriptionId": "Untuk pilihan", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "التوكيد",
+      "content": [
+        "التوكيد قسمان: لفظي، ومعنوي.",
+        "فاللفظي هو تكرار اللفظ الأول، نحو: زيدٌ زيدٌ، وجاءَ القومُ القومُ.",
+        "والمعنوي يكون بألفاظ مخصوصة: النفس، والعين، وكل، وجميع، وكلا، وكلتا، وأجمع.",
+        "نحو: جاءَ القومُ كلُّهم، ورأيتُ القومَ كلَّهم، ومررتُ بالقومِ كلِّهم.",
+        "والتوكيد المعنوي يتبع المؤكد في إعرابه."
+      ],
+      "questions": [
+        {
+          "promptAr": "إلى كم قسم ينقسم التوكيد؟",
+          "promptId": "Taukid terbagi menjadi berapa bagian?",
+          "hint": "Ada pengulangan kata, dan ada kata khusus seperti «كل».",
+          "explanationAr": "التوكيد قسمان: لفظي، وهو تكرار اللفظ؛ ومعنوي، وهو بالألفاظ المخصوصة كالنفس وكل.",
+          "explanationId": "Taukid ada dua: lafzi (pengulangan kata) dan ma'nawi (memakai kata khusus seperti النفس dan كل).",
+          "choices": [
+            { "label": "A", "textAr": "قسم واحد", "descriptionId": "Kurang", "isCorrect": false },
+            { "label": "B", "textAr": "قسمان: لفظي ومعنوي", "descriptionId": "Dua macam", "isCorrect": true },
+            { "label": "C", "textAr": "ثلاثة أقسام", "descriptionId": "Terlalu banyak", "isCorrect": false },
+            { "label": "D", "textAr": "أربعة أقسام", "descriptionId": "Terlalu banyak", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «زيدٌ زيدٌ»، ما نوع التوكيد؟",
+          "promptId": "Pada «زيدٌ زيدٌ», apa jenis taukid-nya?",
+          "hint": "Katanya diulang persis.",
+          "explanationAr": "هو توكيد لفظي، لأن اللفظ الثاني تكرار للأول.",
+          "explanationId": "Itu taukid lafzi, karena kata kedua mengulang kata pertama.",
+          "choices": [
+            { "label": "A", "textAr": "توكيد لفظي", "descriptionId": "Pengulangan kata", "isCorrect": true },
+            { "label": "B", "textAr": "توكيد معنوي", "descriptionId": "Pakai kata khusus", "isCorrect": false },
+            { "label": "C", "textAr": "نعت", "descriptionId": "Bukan sifat", "isCorrect": false },
+            { "label": "D", "textAr": "بدل", "descriptionId": "Bukan badal", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "أيّ الآتي من ألفاظ التوكيد المعنوي؟",
+          "promptId": "Manakah yang termasuk kata taukid ma'nawi?",
+          "hint": "Daftarnya: النفس، العين، كل، جميع، كلا، كلتا، أجمع.",
+          "explanationAr": "من ألفاظ التوكيد المعنوي: النفس، والعين، وكل، وجميع، وكلا، وكلتا، وأجمع.",
+          "explanationId": "Kata taukid ma'nawi antara lain النفس, العين, كل, جميع, كلا, كلتا, dan أجمع.",
+          "choices": [
+            { "label": "A", "textAr": "كريم", "descriptionId": "Ini sifat", "isCorrect": false },
+            { "label": "B", "textAr": "جاء", "descriptionId": "Ini fi'l", "isCorrect": false },
+            { "label": "C", "textAr": "كل", "descriptionId": "Kata taukid ma'nawi", "isCorrect": true },
+            { "label": "D", "textAr": "في", "descriptionId": "Ini huruf jar", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «رأيتُ القومَ كلَّهم»، ما إعراب «كلَّهم»؟",
+          "promptId": "Pada «رأيتُ القومَ كلَّهم», apa i'rab «كلَّهم»?",
+          "hint": "Ia mengikuti «القومَ» yang mansub.",
+          "explanationAr": "كلَّهم توكيد معنوي منصوب، تبع المؤكد «القومَ» المنصوب، والهاء مضاف إليه.",
+          "explanationId": "كلَّهم adalah taukid ma'nawi mansub, mengikuti muakkad القومَ yang mansub; ha' adalah mudhaf ilaih.",
+          "choices": [
+            { "label": "A", "textAr": "توكيد منصوب", "descriptionId": "Mengikuti muakkad mansub", "isCorrect": true },
+            { "label": "B", "textAr": "توكيد مرفوع", "descriptionId": "Muakkad-nya mansub", "isCorrect": false },
+            { "label": "C", "textAr": "نعت منصوب", "descriptionId": "Bukan na'at", "isCorrect": false },
+            { "label": "D", "textAr": "بدل منصوب", "descriptionId": "Bukan badal", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "ما فائدة التوكيد؟",
+          "promptId": "Apa faedah taukid?",
+          "hint": "Ia memperkuat dan menghilangkan keraguan pendengar.",
+          "explanationAr": "فائدة التوكيد تقوية المعنى ودفع احتمال السهو أو الغفلة عن كلام المتكلم.",
+          "explanationId": "Faedah taukid adalah menguatkan makna dan menghilangkan kemungkinan kelalaian atau keraguan pada ucapan pembicara.",
+          "choices": [
+            { "label": "A", "textAr": "تقوية المعنى ودفع احتمال الغفلة", "descriptionId": "Menguatkan makna", "isCorrect": true },
+            { "label": "B", "textAr": "تغيير إعراب الاسم", "descriptionId": "Justru mengikuti i'rab", "isCorrect": false },
+            { "label": "C", "textAr": "بيان هيئة الفاعل", "descriptionId": "Itu hal", "isCorrect": false },
+            { "label": "D", "textAr": "تخصيص العام", "descriptionId": "Itu istitsna/badal", "isCorrect": false }
+          ]
+        }
+      ]
+    },
+    {
+      "chapterTitle": "البدل",
+      "content": [
+        "البدل هو التابع المقصود بالحكم بلا واسطة.",
+        "وهو أربعة أقسام: بدل كل من كل، وبدل بعض من كل، وبدل الاشتمال، وبدل الغلط.",
+        "فبدل الكل من الكل: جاءَ زيدٌ أخوكَ، إذا كان أخوه هو زيد نفسه.",
+        "وبدل البعض من الكل: أكلتُ الرغيفَ ثلثَه.",
+        "وبدل الاشتمال: أعجبني زيدٌ علمُه.",
+        "وبدل الغلط: مررتُ بزيدٍ عمرٍو، إذا أخطأ ثم صحح."
+      ],
+      "questions": [
+        {
+          "promptAr": "ما تعريف البدل؟",
+          "promptId": "Apa definisi badal?",
+          "hint": "Ia adalah tabi' yang menjadi tujuan hukum, tanpa perantara huruf.",
+          "explanationAr": "البدل هو التابع المقصود بالحكم بلا واسطة، نحو: جاءَ زيدٌ أخوكَ.",
+          "explanationId": "Badal adalah tabi' yang menjadi sasaran hukum tanpa perantara, seperti أخوكَ pada جاءَ زيدٌ أخوكَ.",
+          "choices": [
+            { "label": "A", "textAr": "التابع المقصود بالحكم بلا واسطة", "descriptionId": "Tabi' sasaran hukum", "isCorrect": true },
+            { "label": "B", "textAr": "التابع الذي يتوسط بينه وبين متبوعه حرف", "descriptionId": "Itu 'athaf nasaq", "isCorrect": false },
+            { "label": "C", "textAr": "التابع الذي يدل على صفة", "descriptionId": "Itu na'at", "isCorrect": false },
+            { "label": "D", "textAr": "الاسم المرفوع بعد فعل", "descriptionId": "Itu fa'il", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "كم أقسام البدل؟",
+          "promptId": "Ada berapa macam badal?",
+          "hint": "Ada badal kull, ba'dh, isytimal, dan galath.",
+          "explanationAr": "البدل أربعة أقسام: بدل كل من كل، وبدل بعض من كل، وبدل الاشتمال، وبدل الغلط.",
+          "explanationId": "Badal ada empat: badal kull min kull, badal ba'dh min kull, badal isytimal, dan badal galath.",
+          "choices": [
+            { "label": "A", "textAr": "قسمان", "descriptionId": "Kurang", "isCorrect": false },
+            { "label": "B", "textAr": "ثلاثة أقسام", "descriptionId": "Kurang", "isCorrect": false },
+            { "label": "C", "textAr": "أربعة أقسام", "descriptionId": "Empat macam", "isCorrect": true },
+            { "label": "D", "textAr": "خمسة أقسام", "descriptionId": "Terlalu banyak", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «أكلتُ الرغيفَ ثلثَه»، ما نوع البدل؟",
+          "promptId": "Pada «أكلتُ الرغيفَ ثلثَه», apa jenis badal-nya?",
+          "hint": "Yang dimakan hanya sebagian dari rغيف.",
+          "explanationAr": "ثلثَه بدل بعض من كل، لأنه جزء من الرغيف.",
+          "explanationId": "ثلثَه adalah badal ba'dh min kull karena ia sebagian dari الرغيف.",
+          "choices": [
+            { "label": "A", "textAr": "بدل كل من كل", "descriptionId": "Ini bukan seluruhnya", "isCorrect": false },
+            { "label": "B", "textAr": "بدل بعض من كل", "descriptionId": "Sebagian dari keseluruhan", "isCorrect": true },
+            { "label": "C", "textAr": "بدل اشتمال", "descriptionId": "Bukan hubungan keterkaitan", "isCorrect": false },
+            { "label": "D", "textAr": "بدل غلط", "descriptionId": "Bukan koreksi salah ucap", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «أعجبني زيدٌ علمُه»، ما نوع البدل؟",
+          "promptId": "Pada «أعجبني زيدٌ علمُه», apa jenis badal-nya?",
+          "hint": "Ilmu bukan bagian tubuh zаid, tapi berkaitan dengannya.",
+          "explanationAr": "علمُه بدل اشتمال، لأن العلم يشتمل عليه زيد ويصاحبه، وليس جزءًا منه.",
+          "explanationId": "علمُه adalah badal isytimal, karena ilmu melekat pada Zaid dan bukan bagian fisik darinya.",
+          "choices": [
+            { "label": "A", "textAr": "بدل اشتمال", "descriptionId": "Keterkaitan, bukan bagian", "isCorrect": true },
+            { "label": "B", "textAr": "بدل بعض من كل", "descriptionId": "Ilmu bukan bagian fisik", "isCorrect": false },
+            { "label": "C", "textAr": "بدل كل من كل", "descriptionId": "Bukan hal yang sama", "isCorrect": false },
+            { "label": "D", "textAr": "بدل غلط", "descriptionId": "Bukan koreksi", "isCorrect": false }
+          ]
+        },
+        {
+          "promptAr": "في «جاءَ زيدٌ أخوكَ»، ما إعراب «أخوكَ»؟",
+          "promptId": "Pada «جاءَ زيدٌ أخوكَ», apa i'rab «أخوكَ»?",
+          "hint": "Ia mengikuti زيدٌ yang marfu', dan termasuk asmaul khamsah.",
+          "explanationAr": "أخوكَ بدل مرفوع، وعلامة رفعه الواو لأنه من الأسماء الخمسة، والكاف مضاف إليه.",
+          "explanationId": "أخوكَ adalah badal marfu', tandanya waw karena termasuk asmaul khamsah; kaf adalah mudhaf ilaih.",
+          "choices": [
+            { "label": "A", "textAr": "بدل مرفوع بالواو", "descriptionId": "Asmaul khamsah: rafa' dengan waw", "isCorrect": true },
+            { "label": "B", "textAr": "بدل منصوب بالألف", "descriptionId": "Mubdal minhu-nya marfu'", "isCorrect": false },
+            { "label": "C", "textAr": "خبر مرفوع", "descriptionId": "Bukan khabar", "isCorrect": false },
+            { "label": "D", "textAr": "نعت مرفوع", "descriptionId": "Bukan sifat", "isCorrect": false }
+          ]
+        }
+      ]
+    }
+  ]
+}
