@@ -1,5 +1,6 @@
 import { BookCard } from "@/components/learn/book-card";
 import { getBankBooks } from "@/lib/bank-soal";
+import { BANK_TARGET } from "@/lib/bank-constants";
 import { getSession } from "@/lib/session";
 
 export const metadata = {
@@ -58,7 +59,7 @@ export default async function BankSoalPage() {
             <BookCard
               key={book.id}
               book={book}
-              href={book.bankQuestionCount > 0 ? `/bank-soal/${book.slug}` : undefined}
+              href={book.bankQuestionCount >= BANK_TARGET ? `/bank-soal/${book.slug}` : undefined}
               pillLabel={`${book.bankQuestionCount} Soal`}
               unitLabel="Soal"
               badgeLabel="UJIAN"

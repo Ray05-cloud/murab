@@ -2,9 +2,7 @@ import { and, asc, eq, isNull, sql } from "drizzle-orm";
 import { db } from "@/db";
 import { answers, books, choices, examAttempts, questions } from "@/db/schema";
 import type { BookListItem } from "@/lib/learn";
-
-export const BANK_TARGET = 100;
-export const BANK_PASS_SCORE = 75;
+import { BANK_TARGET } from "@/lib/bank-constants";
 
 export type BankBookItem = BookListItem & {
   bankQuestionCount: number;

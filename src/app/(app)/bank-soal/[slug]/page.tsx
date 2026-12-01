@@ -27,7 +27,7 @@ export default async function BankSoalSlugPage({
   if (!exam) notFound();
 
   return (
-    <div className="mx-auto w-full max-w-4xl">
+    <div className="mx-auto w-full max-w-6xl">
       <nav aria-label="Breadcrumb" className="mb-5 flex items-center gap-1.5 text-sm text-slate-500">
         <Link href="/bank-soal" className="transition-colors hover:text-[#047857]">
           Bank Soal
