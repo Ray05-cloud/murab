@@ -32,3 +32,16 @@ export const latihanSchema = z.object({
 export type MasukInput = z.infer<typeof masukSchema>;
 export type DaftarInput = z.infer<typeof daftarSchema>;
 export type LatihanInput = z.infer<typeof latihanSchema>;
+export type UjianInput = z.infer<typeof ujianSchema>;
+export const ujianSchema = z.object({
+  bookId: z.uuid("Kitab tidak valid"),
+  answers: z
+    .array(
+      z.object({
+        questionId: z.uuid("Soal tidak valid"),
+        choiceId: z.uuid("Pilihan tidak valid"),
+        flagged: z.boolean().optional().default(false),
+      }),
+    )
+    .min(1, "Pilih satu jawaban terlebih dahulu"),
+});
