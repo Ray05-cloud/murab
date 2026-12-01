@@ -15,7 +15,23 @@ function getStatus(book: BookListItem) {
   return "belum" as const;
 }
 
-export function BookCard({ book }: { book: BookListItem }) {
+export function BookCard({
+  book,
+  href,
+  pillLabel,
+  unitLabel = "Pelajaran",
+  badgeLabel,
+  progressLabel = "Progress Selesai",
+  emptyLabel = "Belum ada bab",
+}: {
+  book: BookListItem;
+  href?: string;
+  pillLabel?: string;
+  unitLabel?: string;
+  badgeLabel?: string;
+  progressLabel?: string;
+  emptyLabel?: string;
+}) {
   const meta = LEVEL_META[book.level] ?? {
     badge: book.level.toUpperCase(),
     bab: "KITAB",
@@ -44,7 +60,7 @@ export function BookCard({ book }: { book: BookListItem }) {
             {meta.badge}
           </span>
           <span className="rounded-full bg-black/20 px-3 py-1 text-[11px] font-bold tracking-wide text-white ring-1 ring-white/10">
-            {meta.bab}
+            {badgeLabel ?? meta.bab}
           </span>
         </div>
 
@@ -67,7 +83,7 @@ export function BookCard({ book }: { book: BookListItem }) {
 
         <div className="relative mt-4 flex items-end justify-between gap-3">
           <span className="rounded-full bg-white/10 px-3 py-1.5 text-[11px] font-medium text-white/95 ring-1 ring-white/15">
-            {book.lessonCount} Sub Bab Pembelajaran
+            {pillLabel ?? `${book.lessonCount} Sub Bab Pembelajaran`}
           </span>
           <p className="text-right text-[11px] font-medium text-emerald-100/70">
             {coverAuthor}
@@ -110,7 +126,7 @@ export function BookCard({ book }: { book: BookListItem }) {
 
         <div className="mt-5 flex-1">
           <div className="flex items-center justify-between gap-3 text-sm">
-            <span className="font-medium text-slate-700">Progress Selesai</span>
+            <span className="font-medium text-slate-700">{progressLabel}</span>
             <span className="font-semibold tabular-nums text-slate-900">
               {book.lessonCount > 0 ? (
                 status === "selesai" ? (
@@ -122,7 +138,7 @@ export function BookCard({ book }: { book: BookListItem }) {
                   </>
                 )
               ) : (
-                <span className="text-slate-500">Belum ada bab</span>
+                <span className="text-slate-500">{emptyLabel}</span>
               )}
             </span>
           </div>
@@ -149,10 +165,10 @@ export function BookCard({ book }: { book: BookListItem }) {
               <BookOpen aria-hidden="true" className="size-4 text-slate-400" />
             )}
             <span className="tabular-nums">
-              {book.completedLessonCount} / {book.lessonCount} Pelajaran
+              {book.completedLessonCount} / {book.lessonCount} {unitLabel}
             </span>
           </span>
-          {hasChapters ? (
+          {hasChapters || href ? (
             <ChevronRight
               aria-hidden="true"
               className="size-5 text-slate-400 transition-transform duration-200 group-hover:translate-x-0.5 group-focus-visible:translate-x-0.5"
@@ -168,9 +184,11 @@ export function BookCard({ book }: { book: BookListItem }) {
   const className =
     "group flex h-full flex-col overflow-hidden rounded-[1.25rem] border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition-[transform,box-shadow,border-color] duration-300 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#047857]/40 focus-visible:ring-offset-2 motion-safe:hover:-translate-y-1.5 motion-safe:hover:border-[#047857]/60 motion-safe:hover:shadow-[0_18px_40px_rgba(4,120,87,0.22),0_0_0_1px_rgba(4,120,87,0.35)]";
 
-  if (hasChapters) {
+  const targetHref = href ?? `/pembelajaran/${book.slug}`;
+
+  if (hasChapters || href) {
     return (
-      <Link href={`/pembelajaran/${book.slug}`} className={className}>
+      <Link href={targetHref} className={className}>
         {content}
       </Link>
     );
