@@ -30,6 +30,13 @@ export async function kirimLatihanAction(
   _prev: ActionResult<LatihanResult> | null,
   formData: FormData,
 ): Promise<ActionResult<LatihanResult>> {
+  let session;
+  try {
+    session = await requireSession();
+  } catch {
+    return { success: false, error: "Sesi kamu habis. Masuk lagi untuk mengirim jawaban." };
+  }
+
   let parsedAnswers: unknown;
   try {
     parsedAnswers = JSON.parse(String(formData.get("answers") ?? "[]"));
@@ -50,9 +57,10 @@ export async function kirimLatihanAction(
     };
   }
 
-  const session = await requireSession();
   const userId = session.user.id;
   const { lessonId } = parsed.data;
+
+  try {
 
   const questionRows = await db
     .select({
@@ -227,4 +235,8 @@ export async function kirimLatihanAction(
       nextTitle,
     },
   };
+  } catch (err) {
+    console.error("[kirimLatihanAction]", err);
+    return { success: false, error: "Gagal mengirim jawaban. Coba lagi." };
+  }
 }
