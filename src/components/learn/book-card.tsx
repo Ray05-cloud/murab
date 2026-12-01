@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { BookOpen, CheckCircle2, ChevronRight } from "lucide-react";
 import type { BookListItem } from "@/lib/learn";
+import { BANK_PASS_SCORE } from "@/lib/bank-constants";
 
 const LEVEL_META: Record<string, { badge: string; bab: string; tone: string }> = {
   Dasar: { badge: "TINGKAT 1 • DASAR", bab: "BAB 1", tone: "NAHWU DASAR" },
@@ -24,7 +25,7 @@ export function BookCard({
   progressLabel = "Progress Selesai",
   emptyLabel = "Belum ada bab",
 }: {
-  book: BookListItem;
+  book: BookListItem & { bestScore?: number | null };
   href?: string;
   pillLabel?: string;
   unitLabel?: string;
@@ -155,6 +156,17 @@ export function BookCard({
               style={{ width: `${progress}%` }}
             />
           </div>
+          {typeof book.bestScore === "number" ? (
+            <p className="mt-2 text-xs font-medium text-slate-500">
+              Skor terbaik:{" "}
+              <span className="font-semibold tabular-nums text-slate-700">
+                {book.bestScore}/{book.lessonCount}
+              </span>
+              {book.bestScore >= BANK_PASS_SCORE ? (
+                <span className="ml-1.5 font-semibold text-[#047857]">· Lulus</span>
+              ) : null}
+            </p>
+          ) : null}
         </div>
 
         <div className="mt-5 flex items-center justify-between gap-3 border-t border-slate-100 pt-4 text-sm text-slate-500">
