@@ -42,3 +42,4 @@ next-env.d.ts
 
 # Fase 0A: contoh ENV boleh masuk git, file ENV asli tidak
 !.env.example
+
